@@ -1,0 +1,9 @@
+# Obsidian local workspace and trash
+/.obsidian/workspace.json
+/.obsidian/workspace-mobile.json
+/.trash/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
