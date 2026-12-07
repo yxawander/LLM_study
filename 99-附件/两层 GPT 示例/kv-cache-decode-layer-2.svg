@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="371" viewBox="0 0 760 371" font-family="Segoe UI, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">Decode · 第 2 层 KV Cache</title>
+  <desc id="description">Decode 第 2 层 KV Cache，K 和 V 各为 (2, 2) → (3, 2)。我的 K [0.9375, 0]，V [0.4688, 0]，读取旧缓存。喜欢的 K [0.0773, 0.8602]，V [0.0387, 0.4301]，读取旧缓存。学习的 K [0.8827, 0.8827]，V [0.4414, 0.4414]，本轮投影并追加。</desc>
+  <rect x="0.5" y="0.5" width="759" height="370" rx="16" fill="#1f232a" stroke="#363e4b"/>
+  <text x="20" y="36" fill="#83b6ff" font-size="20" font-weight="600" text-anchor="start">第 2 层 KV Cache</text>
+  <text x="740" y="36" fill="#b4c0d0" font-size="14" font-weight="400" text-anchor="end">Decode</text>
+  <text x="196" y="65" fill="#f0f4fa" font-size="18" font-weight="600" text-anchor="middle">K Cache</text>
+  <text x="564" y="65" fill="#f0f4fa" font-size="18" font-weight="600" text-anchor="middle">V Cache</text>
+  <rect x="20" y="82" width="352" height="66" rx="9" fill="#252c37" stroke="#5d7cab"/>
+  <text x="33" y="104" fill="#c3d5f0" font-size="14" font-weight="400" text-anchor="start">我</text>
+  <text x="196" y="130" fill="#f0f4fa" font-size="22" font-weight="600" text-anchor="middle" font-family="Cambria Math, Segoe UI Symbol, serif">k₁⁽²⁾ = [0.9375, 0]</text>
+  <rect x="388" y="82" width="352" height="66" rx="9" fill="#252c37" stroke="#5d7cab"/>
+  <text x="401" y="104" fill="#c3d5f0" font-size="14" font-weight="400" text-anchor="start">我</text>
+  <text x="564" y="130" fill="#f0f4fa" font-size="22" font-weight="600" text-anchor="middle" font-family="Cambria Math, Segoe UI Symbol, serif">v₁⁽²⁾ = [0.4688, 0]</text>
+  <rect x="20" y="156" width="352" height="66" rx="9" fill="#252c37" stroke="#5d7cab"/>
+  <text x="33" y="178" fill="#c3d5f0" font-size="14" font-weight="400" text-anchor="start">喜欢</text>
+  <text x="196" y="204" fill="#f0f4fa" font-size="22" font-weight="600" text-anchor="middle" font-family="Cambria Math, Segoe UI Symbol, serif">k₂⁽²⁾ = [0.0773, 0.8602]</text>
+  <rect x="388" y="156" width="352" height="66" rx="9" fill="#252c37" stroke="#5d7cab"/>
+  <text x="401" y="178" fill="#c3d5f0" font-size="14" font-weight="400" text-anchor="start">喜欢</text>
+  <text x="564" y="204" fill="#f0f4fa" font-size="22" font-weight="600" text-anchor="middle" font-family="Cambria Math, Segoe UI Symbol, serif">v₂⁽²⁾ = [0.0387, 0.4301]</text>
+  <rect x="20" y="230" width="352" height="66" rx="9" fill="#1d342e" stroke="#5cd5a0"/>
+  <text x="33" y="252" fill="#a9f0d1" font-size="14" font-weight="400" text-anchor="start">学习</text>
+  <text x="196" y="278" fill="#f0f4fa" font-size="22" font-weight="600" text-anchor="middle" font-family="Cambria Math, Segoe UI Symbol, serif">k₃⁽²⁾ = [0.8827, 0.8827]</text>
+  <rect x="388" y="230" width="352" height="66" rx="9" fill="#1d342e" stroke="#5cd5a0"/>
+  <text x="401" y="252" fill="#a9f0d1" font-size="14" font-weight="400" text-anchor="start">学习</text>
+  <text x="564" y="278" fill="#f0f4fa" font-size="22" font-weight="600" text-anchor="middle" font-family="Cambria Math, Segoe UI Symbol, serif">v₃⁽²⁾ = [0.4414, 0.4414]</text>
+  <text x="196" y="319" fill="#d0d9e8" font-size="16" font-weight="400" text-anchor="middle">(2, 2) → (3, 2)</text>
+  <text x="564" y="319" fill="#d0d9e8" font-size="16" font-weight="400" text-anchor="middle">(2, 2) → (3, 2)</text>
+  <rect x="218" y="338" width="12" height="12" rx="3" fill="#252c37" stroke="#5d7cab"/>
+  <text x="240" y="349" fill="#c3d5f0" font-size="15" font-weight="400" text-anchor="start">读取旧缓存</text>
+  <rect x="410" y="338" width="12" height="12" rx="3" fill="#1d342e" stroke="#5cd5a0"/>
+  <text x="432" y="349" fill="#a9f0d1" font-size="15" font-weight="400" text-anchor="start">本轮投影并追加</text>
+</svg>

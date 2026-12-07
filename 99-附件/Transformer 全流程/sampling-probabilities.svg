@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="198" viewBox="0 0 600 198" font-family="Segoe UI, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title">
+  <title id="title">采样概率：人工智能 60%、知识 20%、数学 10%、英语 7%、其他 3%</title>
+  <rect x=".5" y=".5" width="599" height="197" rx="12" fill="#1f232a" stroke="#363e4b"/>
+  <text x="25" y="34" fill="#f0f4fa" font-size="15" text-anchor="start" font-weight="400">人工智能</text>
+  <rect x="112" y="21" width="410" height="16" rx="4" fill="#363e4b" stroke="none"/>
+  <rect x="112" y="21" width="246" height="16" rx="4" fill="#629eff" stroke="none"/>
+  <text x="572" y="34" fill="#f0f4fa" font-size="15" text-anchor="end" font-weight="600">60%</text>
+  <text x="25" y="66" fill="#f0f4fa" font-size="15" text-anchor="start" font-weight="400">知识</text>
+  <rect x="112" y="53" width="410" height="16" rx="4" fill="#363e4b" stroke="none"/>
+  <rect x="112" y="53" width="82" height="16" rx="4" fill="#629eff" stroke="none"/>
+  <text x="572" y="66" fill="#f0f4fa" font-size="15" text-anchor="end" font-weight="600">20%</text>
+  <text x="25" y="98" fill="#f0f4fa" font-size="15" text-anchor="start" font-weight="400">数学</text>
+  <rect x="112" y="85" width="410" height="16" rx="4" fill="#363e4b" stroke="none"/>
+  <rect x="112" y="85" width="41" height="16" rx="4" fill="#629eff" stroke="none"/>
+  <text x="572" y="98" fill="#f0f4fa" font-size="15" text-anchor="end" font-weight="600">10%</text>
+  <text x="25" y="130" fill="#f0f4fa" font-size="15" text-anchor="start" font-weight="400">英语</text>
+  <rect x="112" y="117" width="410" height="16" rx="4" fill="#363e4b" stroke="none"/>
+  <rect x="112" y="117" width="28.7" height="16" rx="4" fill="#629eff" stroke="none"/>
+  <text x="572" y="130" fill="#f0f4fa" font-size="15" text-anchor="end" font-weight="600">7%</text>
+  <text x="25" y="162" fill="#f0f4fa" font-size="15" text-anchor="start" font-weight="400">其他</text>
+  <rect x="112" y="149" width="410" height="16" rx="4" fill="#363e4b" stroke="none"/>
+  <rect x="112" y="149" width="12.3" height="16" rx="4" fill="#629eff" stroke="none"/>
+  <text x="572" y="162" fill="#f0f4fa" font-size="15" text-anchor="end" font-weight="600">3%</text>
+</svg>

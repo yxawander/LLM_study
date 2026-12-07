@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="128" viewBox="0 0 600 128" font-family="Segoe UI, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title">
+  <title id="title">分词示例：我 101、喜欢 205、学习 318、人工智能 426、。12</title>
+  <rect x=".5" y=".5" width="599" height="127" rx="12" fill="#1f232a" stroke="#363e4b"/>
+  <rect x="24" y="12" width="104" height="37" rx="6" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="76" y="36" fill="#f0f4fa" font-size="15" text-anchor="middle" font-weight="600">我</text>
+  <text x="76" y="68" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">↓</text>
+  <rect x="24" y="78" width="104" height="36" rx="6" fill="#252c37" stroke="none"/>
+  <text x="76" y="101" fill="#f0f4fa" font-size="15" text-anchor="middle" font-weight="400">101</text>
+  <rect x="135" y="12" width="104" height="37" rx="6" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="187" y="36" fill="#f0f4fa" font-size="15" text-anchor="middle" font-weight="600">喜欢</text>
+  <text x="187" y="68" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">↓</text>
+  <rect x="135" y="78" width="104" height="36" rx="6" fill="#252c37" stroke="none"/>
+  <text x="187" y="101" fill="#f0f4fa" font-size="15" text-anchor="middle" font-weight="400">205</text>
+  <rect x="246" y="12" width="104" height="37" rx="6" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="298" y="36" fill="#f0f4fa" font-size="15" text-anchor="middle" font-weight="600">学习</text>
+  <text x="298" y="68" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">↓</text>
+  <rect x="246" y="78" width="104" height="36" rx="6" fill="#252c37" stroke="none"/>
+  <text x="298" y="101" fill="#f0f4fa" font-size="15" text-anchor="middle" font-weight="400">318</text>
+  <rect x="357" y="12" width="104" height="37" rx="6" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="409" y="36" fill="#f0f4fa" font-size="15" text-anchor="middle" font-weight="600">人工智能</text>
+  <text x="409" y="68" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">↓</text>
+  <rect x="357" y="78" width="104" height="36" rx="6" fill="#252c37" stroke="none"/>
+  <text x="409" y="101" fill="#f0f4fa" font-size="15" text-anchor="middle" font-weight="400">426</text>
+  <rect x="468" y="12" width="104" height="37" rx="6" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="520" y="36" fill="#f0f4fa" font-size="15" text-anchor="middle" font-weight="600">。</text>
+  <text x="520" y="68" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">↓</text>
+  <rect x="468" y="78" width="104" height="36" rx="6" fill="#252c37" stroke="none"/>
+  <text x="520" y="101" fill="#f0f4fa" font-size="15" text-anchor="middle" font-weight="400">12</text>
+</svg>

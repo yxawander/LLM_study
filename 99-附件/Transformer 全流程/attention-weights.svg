@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="166" viewBox="0 0 600 166" font-family="Segoe UI, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title">
+  <title id="title">“学习”的注意力权重：我 10%、喜欢 60%、学习 30%、人工智能 0%</title>
+  <rect x=".5" y=".5" width="599" height="165" rx="12" fill="#1f232a" stroke="#363e4b"/>
+  <text x="25" y="34" fill="#f0f4fa" font-size="15" text-anchor="start" font-weight="400">我</text>
+  <rect x="112" y="21" width="410" height="16" rx="4" fill="#363e4b" stroke="none"/>
+  <rect x="112" y="21" width="41" height="16" rx="4" fill="#629eff" stroke="none"/>
+  <text x="572" y="34" fill="#f0f4fa" font-size="15" text-anchor="end" font-weight="600">10%</text>
+  <text x="25" y="66" fill="#f0f4fa" font-size="15" text-anchor="start" font-weight="400">喜欢</text>
+  <rect x="112" y="53" width="410" height="16" rx="4" fill="#363e4b" stroke="none"/>
+  <rect x="112" y="53" width="246" height="16" rx="4" fill="#629eff" stroke="none"/>
+  <text x="572" y="66" fill="#f0f4fa" font-size="15" text-anchor="end" font-weight="600">60%</text>
+  <text x="25" y="98" fill="#f0f4fa" font-size="15" text-anchor="start" font-weight="400">学习</text>
+  <rect x="112" y="85" width="410" height="16" rx="4" fill="#363e4b" stroke="none"/>
+  <rect x="112" y="85" width="123" height="16" rx="4" fill="#629eff" stroke="none"/>
+  <text x="572" y="98" fill="#f0f4fa" font-size="15" text-anchor="end" font-weight="600">30%</text>
+  <text x="25" y="130" fill="#f0f4fa" font-size="15" text-anchor="start" font-weight="400">人工智能</text>
+  <rect x="112" y="117" width="410" height="16" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="572" y="130" fill="#f0f4fa" font-size="15" text-anchor="end" font-weight="600">0%</text>
+</svg>

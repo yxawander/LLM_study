@@ -1,5 +1,6 @@
 {
   "showRibbon": false,
-  "theme": "moonstone",
-  "showViewHeader": true
+  "theme": "system",
+  "showViewHeader": true,
+  "baseFontSizeAction": true
 }

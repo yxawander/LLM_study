@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="237" viewBox="0 0 600 237" font-family="Segoe UI, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title">
+  <title id="title">4 Tokens 的 KV Cache 对照：无缓存稠密矩阵 16 个元素，有缓存本轮计算 4 个元素</title>
+  <rect x=".5" y=".5" width="599" height="236" rx="12" fill="#1f232a" stroke="#363e4b"/>
+  <text x="153" y="30" fill="#f0f4fa" font-size="15" text-anchor="middle" font-weight="600">无 KV Cache · 16</text>
+  <text x="441" y="30" fill="#f0f4fa" font-size="15" text-anchor="middle" font-weight="600">有 KV Cache · 4</text>
+  <text x="153" y="50" fill="#d0d9e8" font-size="13" text-anchor="middle" font-weight="400">稠密 QKᵀ 矩阵元素数</text>
+  <text x="441" y="50" fill="#d0d9e8" font-size="13" text-anchor="middle" font-weight="400">本轮 QKᵀ 元素数</text>
+  <text x="74" y="97" fill="#d0d9e8" font-size="12" text-anchor="end" font-weight="400">Q1</text>
+  <text x="102" y="71" fill="#d0d9e8" font-size="12" text-anchor="middle" font-weight="400">K1</text>
+  <rect x="87" y="79" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="101" y="98" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <text x="135" y="71" fill="#d0d9e8" font-size="12" text-anchor="middle" font-weight="400">K2</text>
+  <rect x="120" y="79" width="29" height="26" rx="4" fill="#252c37" stroke="none"/>
+  <text x="134" y="98" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">×</text>
+  <text x="168" y="71" fill="#d0d9e8" font-size="12" text-anchor="middle" font-weight="400">K3</text>
+  <rect x="153" y="79" width="29" height="26" rx="4" fill="#252c37" stroke="none"/>
+  <text x="167" y="98" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">×</text>
+  <text x="201" y="71" fill="#d0d9e8" font-size="12" text-anchor="middle" font-weight="400">K4</text>
+  <rect x="186" y="79" width="29" height="26" rx="4" fill="#252c37" stroke="none"/>
+  <text x="200" y="98" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">×</text>
+  <text x="74" y="127" fill="#d0d9e8" font-size="12" text-anchor="end" font-weight="400">Q2</text>
+  <rect x="87" y="109" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="101" y="128" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="120" y="109" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="134" y="128" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="153" y="109" width="29" height="26" rx="4" fill="#252c37" stroke="none"/>
+  <text x="167" y="128" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">×</text>
+  <rect x="186" y="109" width="29" height="26" rx="4" fill="#252c37" stroke="none"/>
+  <text x="200" y="128" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">×</text>
+  <text x="74" y="157" fill="#d0d9e8" font-size="12" text-anchor="end" font-weight="400">Q3</text>
+  <rect x="87" y="139" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="101" y="158" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="120" y="139" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="134" y="158" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="153" y="139" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="167" y="158" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="186" y="139" width="29" height="26" rx="4" fill="#252c37" stroke="none"/>
+  <text x="200" y="158" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">×</text>
+  <text x="74" y="187" fill="#d0d9e8" font-size="12" text-anchor="end" font-weight="400">Q4</text>
+  <rect x="87" y="169" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="101" y="188" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="120" y="169" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="134" y="188" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="153" y="169" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="167" y="188" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="186" y="169" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="200" y="188" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <text x="362" y="97" fill="#d0d9e8" font-size="12" text-anchor="end" font-weight="400">Q1</text>
+  <text x="390" y="71" fill="#d0d9e8" font-size="12" text-anchor="middle" font-weight="400">K1</text>
+  <rect x="375" y="79" width="29" height="26" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="389" y="98" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">–</text>
+  <text x="423" y="71" fill="#d0d9e8" font-size="12" text-anchor="middle" font-weight="400">K2</text>
+  <rect x="408" y="79" width="29" height="26" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="422" y="98" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">–</text>
+  <text x="456" y="71" fill="#d0d9e8" font-size="12" text-anchor="middle" font-weight="400">K3</text>
+  <rect x="441" y="79" width="29" height="26" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="455" y="98" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">–</text>
+  <text x="489" y="71" fill="#d0d9e8" font-size="12" text-anchor="middle" font-weight="400">K4</text>
+  <rect x="474" y="79" width="29" height="26" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="488" y="98" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">–</text>
+  <text x="362" y="127" fill="#d0d9e8" font-size="12" text-anchor="end" font-weight="400">Q2</text>
+  <rect x="375" y="109" width="29" height="26" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="389" y="128" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">–</text>
+  <rect x="408" y="109" width="29" height="26" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="422" y="128" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">–</text>
+  <rect x="441" y="109" width="29" height="26" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="455" y="128" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">–</text>
+  <rect x="474" y="109" width="29" height="26" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="488" y="128" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">–</text>
+  <text x="362" y="157" fill="#d0d9e8" font-size="12" text-anchor="end" font-weight="400">Q3</text>
+  <rect x="375" y="139" width="29" height="26" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="389" y="158" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">–</text>
+  <rect x="408" y="139" width="29" height="26" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="422" y="158" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">–</text>
+  <rect x="441" y="139" width="29" height="26" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="455" y="158" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">–</text>
+  <rect x="474" y="139" width="29" height="26" rx="4" fill="#363e4b" stroke="none"/>
+  <text x="488" y="158" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">–</text>
+  <text x="362" y="187" fill="#d0d9e8" font-size="12" text-anchor="end" font-weight="400">Q4</text>
+  <rect x="375" y="169" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="389" y="188" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="408" y="169" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="422" y="188" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="441" y="169" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="455" y="188" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="474" y="169" width="29" height="26" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="488" y="188" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <text x="300" y="219" fill="#d0d9e8" font-size="13" text-anchor="middle" font-weight="400">✓ 有效注意力位置　　× 因果掩码　　– 缓存路径无需计算的历史行</text>
+</svg>

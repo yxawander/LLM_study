@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="265" viewBox="0 0 600 265" font-family="Segoe UI, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title">
+  <title id="title">交叉熵损失直观演示：当正确 Token 的概率为 60% 时，负对数损失为 0.5108</title>
+  <rect x=".5" y=".5" width="599" height="264" rx="12" fill="#1f232a" stroke="#363e4b"/>
+  <text x="24" y="28" fill="#f0f4fa" font-size="15" text-anchor="start" font-weight="600">损失 −ln(p)</text>
+  <text x="51" y="218" fill="#d0d9e8" font-size="13" text-anchor="end" font-weight="400">0</text>
+  <path d="M64 213 H544" fill="none" stroke="#363e4b" stroke-width="1"/>
+  <text x="51" y="185" fill="#d0d9e8" font-size="13" text-anchor="end" font-weight="400">1</text>
+  <path d="M64 180 H544" fill="none" stroke="#363e4b" stroke-width="1"/>
+  <text x="51" y="152" fill="#d0d9e8" font-size="13" text-anchor="end" font-weight="400">2</text>
+  <path d="M64 147 H544" fill="none" stroke="#363e4b" stroke-width="1"/>
+  <text x="51" y="119" fill="#d0d9e8" font-size="13" text-anchor="end" font-weight="400">3</text>
+  <path d="M64 114 H544" fill="none" stroke="#363e4b" stroke-width="1"/>
+  <text x="51" y="86" fill="#d0d9e8" font-size="13" text-anchor="end" font-weight="400">4</text>
+  <path d="M64 81 H544" fill="none" stroke="#363e4b" stroke-width="1"/>
+  <text x="51" y="53" fill="#d0d9e8" font-size="13" text-anchor="end" font-weight="400">5</text>
+  <path d="M64 48 H544" fill="none" stroke="#363e4b" stroke-width="1"/>
+  <path d="M64 48 V213 H544" fill="none" stroke="#d0d9e8" stroke-width="1"/>
+  <text x="64" y="232" fill="#d0d9e8" font-size="13" text-anchor="middle" font-weight="400">1%</text>
+  <text x="156.12121212121212" y="232" fill="#d0d9e8" font-size="13" text-anchor="middle" font-weight="400">20%</text>
+  <text x="253.09090909090912" y="232" fill="#d0d9e8" font-size="13" text-anchor="middle" font-weight="400">40%</text>
+  <text x="350.06060606060606" y="232" fill="#d0d9e8" font-size="13" text-anchor="middle" font-weight="400">60%</text>
+  <text x="447.03030303030306" y="232" fill="#d0d9e8" font-size="13" text-anchor="middle" font-weight="400">80%</text>
+  <text x="544" y="232" fill="#d0d9e8" font-size="13" text-anchor="middle" font-weight="400">100%</text>
+  <path d="M64.0 61.0 L68.8 83.9 L73.7 97.3 L78.5 106.8 L83.4 114.1 L88.2 120.2 L93.1 125.2 L97.9 129.7 L102.8 133.5 L107.6 137.0 L112.5 140.2 L117.3 143.0 L122.2 145.7 L127.0 148.1 L131.9 150.4 L136.7 152.5 L141.6 154.5 L146.4 156.4 L151.3 158.2 L156.1 159.9 L161.0 161.5 L165.8 163.0 L170.7 164.5 L175.5 165.9 L180.4 167.3 L185.2 168.5 L190.1 169.8 L194.9 171.0 L199.8 172.2 L204.6 173.3 L209.5 174.4 L214.3 175.4 L219.2 176.4 L224.0 177.4 L228.8 178.4 L233.7 179.3 L238.5 180.2 L243.4 181.1 L248.2 181.9 L253.1 182.8 L257.9 183.6 L262.8 184.4 L267.6 185.1 L272.5 185.9 L277.3 186.6 L282.2 187.4 L287.0 188.1 L291.9 188.8 L296.7 189.5 L301.6 190.1 L306.4 190.8 L311.3 191.4 L316.1 192.0 L321.0 192.7 L325.8 193.3 L330.7 193.9 L335.5 194.5 L340.4 195.0 L345.2 195.6 L350.1 196.1 L354.9 196.7 L359.8 197.2 L364.6 197.8 L369.5 198.3 L374.3 198.8 L379.2 199.3 L384.0 199.8 L388.8 200.3 L393.7 200.8 L398.5 201.2 L403.4 201.7 L408.2 202.2 L413.1 202.6 L417.9 203.1 L422.8 203.5 L427.6 203.9 L432.5 204.4 L437.3 204.8 L442.2 205.2 L447.0 205.6 L451.9 206.0 L456.7 206.5 L461.6 206.9 L466.4 207.2 L471.3 207.6 L476.1 208.0 L481.0 208.4 L485.8 208.8 L490.7 209.2 L495.5 209.5 L500.4 209.9 L505.2 210.2 L510.1 210.6 L514.9 211.0 L519.8 211.3 L524.6 211.7 L529.5 212.0 L534.3 212.3 L539.2 212.7 L544.0 213.0" fill="none" stroke="#83b6ff" stroke-width="3"/>
+  <circle cx="350.06060606060606" cy="196.14275441572232" r="5" fill="#83b6ff"/>
+  <text x="350.06060606060606" y="182.14275441572232" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="600">60% → 0.5108</text>
+  <text x="304" y="253" fill="#d0d9e8" font-size="13" text-anchor="middle" font-weight="400">正确 Token 的预测概率</text>
+</svg>

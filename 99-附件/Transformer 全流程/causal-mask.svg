@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="527" height="273" viewBox="0 0 527 273" font-family="Segoe UI, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title">
+  <title id="title">因果掩码：查询只关注自身和更早的键</title>
+  <rect x=".5" y=".5" width="526" height="272" rx="12" fill="#1f232a" stroke="#363e4b"/>
+  <text x="24" y="28" fill="#f0f4fa" font-size="15" text-anchor="start" font-weight="600">Query（行）／Key（列）</text>
+  <text x="145" y="57" fill="#f0f4fa" font-size="14" text-anchor="middle" font-weight="400">我</text>
+  <text x="86" y="94" fill="#f0f4fa" font-size="14" text-anchor="end" font-weight="400">我</text>
+  <rect x="97" y="72" width="96" height="33" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="145" y="94" fill="#83b6ff" font-size="16" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="199" y="72" width="96" height="33" rx="4" fill="#252c37" stroke="none"/>
+  <text x="247" y="94" fill="#d0d9e8" font-size="16" text-anchor="middle" font-weight="400">−∞</text>
+  <rect x="301" y="72" width="96" height="33" rx="4" fill="#252c37" stroke="none"/>
+  <text x="349" y="94" fill="#d0d9e8" font-size="16" text-anchor="middle" font-weight="400">−∞</text>
+  <rect x="403" y="72" width="96" height="33" rx="4" fill="#252c37" stroke="none"/>
+  <text x="451" y="94" fill="#d0d9e8" font-size="16" text-anchor="middle" font-weight="400">−∞</text>
+  <text x="247" y="57" fill="#f0f4fa" font-size="14" text-anchor="middle" font-weight="400">喜欢</text>
+  <text x="86" y="132" fill="#f0f4fa" font-size="14" text-anchor="end" font-weight="400">喜欢</text>
+  <rect x="97" y="110" width="96" height="33" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="145" y="132" fill="#83b6ff" font-size="16" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="199" y="110" width="96" height="33" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="247" y="132" fill="#83b6ff" font-size="16" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="301" y="110" width="96" height="33" rx="4" fill="#252c37" stroke="none"/>
+  <text x="349" y="132" fill="#d0d9e8" font-size="16" text-anchor="middle" font-weight="400">−∞</text>
+  <rect x="403" y="110" width="96" height="33" rx="4" fill="#252c37" stroke="none"/>
+  <text x="451" y="132" fill="#d0d9e8" font-size="16" text-anchor="middle" font-weight="400">−∞</text>
+  <text x="349" y="57" fill="#f0f4fa" font-size="14" text-anchor="middle" font-weight="400">学习</text>
+  <text x="86" y="170" fill="#f0f4fa" font-size="14" text-anchor="end" font-weight="400">学习</text>
+  <rect x="97" y="148" width="96" height="33" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="145" y="170" fill="#83b6ff" font-size="16" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="199" y="148" width="96" height="33" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="247" y="170" fill="#83b6ff" font-size="16" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="301" y="148" width="96" height="33" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="349" y="170" fill="#83b6ff" font-size="16" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="403" y="148" width="96" height="33" rx="4" fill="#252c37" stroke="none"/>
+  <text x="451" y="170" fill="#d0d9e8" font-size="16" text-anchor="middle" font-weight="400">−∞</text>
+  <text x="451" y="57" fill="#f0f4fa" font-size="14" text-anchor="middle" font-weight="400">人工智能</text>
+  <text x="86" y="208" fill="#f0f4fa" font-size="14" text-anchor="end" font-weight="400">人工智能</text>
+  <rect x="97" y="186" width="96" height="33" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="145" y="208" fill="#83b6ff" font-size="16" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="199" y="186" width="96" height="33" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="247" y="208" fill="#83b6ff" font-size="16" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="301" y="186" width="96" height="33" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="349" y="208" fill="#83b6ff" font-size="16" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="403" y="186" width="96" height="33" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="451" y="208" fill="#83b6ff" font-size="16" text-anchor="middle" font-weight="400">✓</text>
+  <rect x="112" y="231" width="30" height="22" rx="4" fill="#222b3b" stroke="#5d7cab"/>
+  <text x="127" y="247" fill="#83b6ff" font-size="15" text-anchor="middle" font-weight="400">✓</text>
+  <text x="151" y="247" fill="#d0d9e8" font-size="14" text-anchor="start" font-weight="400">允许关注</text>
+  <rect x="290" y="231" width="30" height="22" rx="4" fill="#252c37" stroke="none"/>
+  <text x="305" y="247" fill="#d0d9e8" font-size="15" text-anchor="middle" font-weight="400">−∞</text>
+  <text x="329" y="247" fill="#d0d9e8" font-size="14" text-anchor="start" font-weight="400">禁止关注</text>
+</svg>
