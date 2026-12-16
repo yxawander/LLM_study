@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="366" viewBox="0 0 760 366" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">动态偏置改变 Top-1 的选择</title>
+<desc id="description">专家 1、2 长期过载后减去 0.1，专家 3、4 加 0.1。选择由专家 1 转为专家 3，专家 3 的原始权重仍为 0.45。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="365" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">动态偏置改变 Top-1 的选择</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">选择分数 = 原始分数 + 路由偏置。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">调整前 · Top-1 选择专家 1</text>
+<rect x="24" y="121" width="712" height="38" rx="5" fill="#252c37" stroke="none"/>
+<text x="36" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">专家</text>
+<text x="214" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">原始分数</text>
+<text x="392" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">偏置</text>
+<text x="570" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">选择分数</text>
+<rect x="24" y="160" width="712" height="36" rx="5" fill="#233e3b" stroke="none"/>
+<text x="36" y="183" fill="#83d8bd" font-size="16" font-weight="650" text-anchor="start">1</text>
+<text x="214" y="183" fill="#83d8bd" font-size="16" font-weight="400" text-anchor="start">0.52</text>
+<text x="392" y="183" fill="#83d8bd" font-size="16" font-weight="400" text-anchor="start">0</text>
+<text x="570" y="183" fill="#83d8bd" font-size="16" font-weight="400" text-anchor="start">0.52</text>
+<line x1="24" y1="235" x2="736" y2="235" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="221" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">2</text>
+<text x="214" y="221" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0.47</text>
+<text x="392" y="221" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0</text>
+<text x="570" y="221" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0.47</text>
+<line x1="24" y1="273" x2="736" y2="273" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="259" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">3</text>
+<text x="214" y="259" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0.45</text>
+<text x="392" y="259" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0</text>
+<text x="570" y="259" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0.45</text>
+<line x1="24" y1="311" x2="736" y2="311" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="297" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">4</text>
+<text x="214" y="297" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0.40</text>
+<text x="392" y="297" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0</text>
+<text x="570" y="297" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0.40</text>
+<text x="24" y="339" fill="#83d8bd" font-size="16" font-weight="650" text-anchor="start">选中专家实际使用的加权分数仍为 0.52。</text>
+<animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">调整后 · Top-1 选择专家 3</text>
+<rect x="24" y="121" width="712" height="38" rx="5" fill="#252c37" stroke="none"/>
+<text x="36" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">专家</text>
+<text x="214" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">原始分数</text>
+<text x="392" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">偏置</text>
+<text x="570" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">选择分数</text>
+<line x1="24" y1="197" x2="736" y2="197" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="183" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">1</text>
+<text x="214" y="183" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0.52</text>
+<text x="392" y="183" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">−0.10</text>
+<text x="570" y="183" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0.42</text>
+<line x1="24" y1="235" x2="736" y2="235" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="221" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">2</text>
+<text x="214" y="221" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0.47</text>
+<text x="392" y="221" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">−0.10</text>
+<text x="570" y="221" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0.37</text>
+<rect x="24" y="236" width="712" height="36" rx="5" fill="#233e3b" stroke="none"/>
+<text x="36" y="259" fill="#83d8bd" font-size="16" font-weight="650" text-anchor="start">3</text>
+<text x="214" y="259" fill="#83d8bd" font-size="16" font-weight="400" text-anchor="start">0.45</text>
+<text x="392" y="259" fill="#83d8bd" font-size="16" font-weight="400" text-anchor="start">+0.10</text>
+<text x="570" y="259" fill="#83d8bd" font-size="16" font-weight="400" text-anchor="start">0.55</text>
+<line x1="24" y1="311" x2="736" y2="311" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="297" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">4</text>
+<text x="214" y="297" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0.40</text>
+<text x="392" y="297" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">+0.10</text>
+<text x="570" y="297" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">0.50</text>
+<text x="24" y="339" fill="#83d8bd" font-size="16" font-weight="650" text-anchor="start">选中专家实际使用的加权分数仍为 0.45。</text>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+</g>
+</svg>

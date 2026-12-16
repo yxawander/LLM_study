@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="282" viewBox="0 0 760 282" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">同题四个回答的组内标准化</title>
+<desc id="description">对 17 × 23 采样四次。正确答案是 391，答对得 1 分，答错得 0 分。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="281" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">同题四个回答的组内标准化</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">对 17 × 23 采样四次。正确答案是 391，答对得 1 分，答错得 0 分。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 1 步　模型回答</text>
+<rect x="24" y="130" width="168.25" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="108.125" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 1</text>
+<text x="108.125" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">391</text>
+<rect x="205.25" y="130" width="168.25" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="289.375" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 2</text>
+<text x="289.375" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">392</text>
+<rect x="386.5" y="130" width="168.25" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="470.625" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 3</text>
+<text x="470.625" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">390</text>
+<rect x="567.75" y="130" width="168.25" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="651.875" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 4</text>
+<text x="651.875" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">400</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">四个回答来自同一问题，可以在组内比较。</text>
+<animate attributeName="opacity" values="1;0;0;0;1" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 2 步　计算奖励</text>
+<rect x="24" y="130" width="168.25" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="108.125" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 1</text>
+<text x="108.125" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">1</text>
+<rect x="205.25" y="130" width="168.25" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="289.375" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 2</text>
+<text x="289.375" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="386.5" y="130" width="168.25" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="470.625" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 3</text>
+<text x="470.625" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="567.75" y="130" width="168.25" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="651.875" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 4</text>
+<text x="651.875" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">只有回答 1 正确，组内平均奖励为 (1 + 0 + 0 + 0) / 4 = 0.25。</text>
+<animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 3 步　减去组内均值 0.25</text>
+<rect x="24" y="130" width="168.25" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="108.125" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 1</text>
+<text x="108.125" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">+0.75</text>
+<rect x="205.25" y="130" width="168.25" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="289.375" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 2</text>
+<text x="289.375" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">−0.25</text>
+<rect x="386.5" y="130" width="168.25" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="470.625" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 3</text>
+<text x="470.625" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">−0.25</text>
+<rect x="567.75" y="130" width="168.25" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="651.875" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 4</text>
+<text x="651.875" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">−0.25</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">中心化后，回答 1 高于平均水平，其余三个回答低于平均水平。</text>
+<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="3">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 4 步　除以总体标准差 0.433</text>
+<rect x="24" y="130" width="168.25" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="108.125" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 1</text>
+<text x="108.125" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">+1.732</text>
+<rect x="205.25" y="130" width="168.25" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="289.375" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 2</text>
+<text x="289.375" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">−0.577</text>
+<rect x="386.5" y="130" width="168.25" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="470.625" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 3</text>
+<text x="470.625" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">−0.577</text>
+<rect x="567.75" y="130" width="168.25" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="651.875" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 4</text>
+<text x="651.875" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">−0.577</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">回答 1 获得正优势，其余回答获得负优势。这里忽略防止除零的小量。</text>
+<animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+</svg>

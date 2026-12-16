@@ -3,5 +3,7 @@
   "readableLineLength": false,
   "promptDelete": false,
   "foldHeading": true,
-  "showInlineTitle": false
+  "showInlineTitle": false,
+  "spellcheck": false,
+  "alwaysUpdateLinks": true
 }

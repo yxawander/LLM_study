@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="392" viewBox="0 0 760 392" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">权重分布与 16 个量化等级</title>
+<desc id="description">用同样的 4 位编码比较两种刻度分布。非均匀刻度仅作示意，不代表 NF4 的精确码本。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="391" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">权重分布与 16 个量化等级</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">用同样的 4 位编码比较两种刻度分布。非均匀刻度仅作示意，不代表 NF4 的精确码本。</text>
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">权重近似服从以 0 为中心的正态分布</text>
+<text x="24" y="178" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="start">权重密度</text>
+<path d="M164 210L164 209.86L168.7 209.83L173.4 209.79L178.1 209.75L182.8 209.69L187.5 209.62L192.2 209.54L196.9 209.44L201.6 209.33L206.3 209.19L211 209.03L215.7 208.85L220.4 208.63L225.1 208.37L229.8 208.08L234.5 207.74L239.2 207.35L243.9 206.91L248.60000000000002 206.40L253.3 205.83L258 205.18L262.7 204.44L267.4 203.63L272.1 202.71L276.8 201.70L281.5 200.58L286.2 199.34L290.9 197.98L295.6 196.51L300.3 194.90L305 193.16L309.70000000000005 191.29L314.4 189.29L319.1 187.15L323.8 184.88L328.5 182.48L333.20000000000005 179.97L337.9 177.34L342.6 174.61L347.3 171.78L352 168.88L356.70000000000005 165.91L361.4 162.90L366.1 159.86L370.8 156.82L375.5 153.79L380.20000000000005 150.81L384.9 147.88L389.6 145.05L394.3 142.32L399 139.74L403.70000000000005 137.31L408.4 135.07L413.1 133.04L417.8 131.23L422.5 129.67L427.2 128.37L431.90000000000003 127.34L436.6 126.60L441.3 126.15L446 126.00L450.7 126.15L455.40000000000003 126.60L460.1 127.34L464.8 128.37L469.5 129.67L474.2 131.23L478.90000000000003 133.04L483.6 135.07L488.3 137.31L493 139.74L497.7 142.32L502.40000000000003 145.05L507.1 147.88L511.8 150.81L516.5 153.79L521.2 156.82L525.9000000000001 159.86L530.6 162.90L535.3 165.91L540 168.88L544.7 171.78L549.4000000000001 174.61L554.1 177.34L558.8 179.97L563.5 182.48L568.2 184.88L572.9000000000001 187.15L577.6 189.29L582.3 191.29L587 193.16L591.7 194.90L596.4000000000001 196.51L601.1 197.98L605.8 199.34L610.5 200.58L615.2 201.70L619.9000000000001 202.71L624.6 203.63L629.3 204.44L634 205.18L638.7 205.83L643.4000000000001 206.40L648.1 206.91L652.8 207.35L657.5 207.74L662.2 208.08L666.9000000000001 208.37L671.6 208.63L676.3000000000001 208.85L681 209.03L685.7 209.19L690.4 209.33L695.1 209.44L699.8000000000001 209.54L704.5 209.62L709.2 209.69L713.9 209.75L718.6 209.79L723.3000000000001 209.83L728 209.86V210Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M164 209.86L168.7 209.83L173.4 209.79L178.1 209.75L182.8 209.69L187.5 209.62L192.2 209.54L196.9 209.44L201.6 209.33L206.3 209.19L211 209.03L215.7 208.85L220.4 208.63L225.1 208.37L229.8 208.08L234.5 207.74L239.2 207.35L243.9 206.91L248.60000000000002 206.40L253.3 205.83L258 205.18L262.7 204.44L267.4 203.63L272.1 202.71L276.8 201.70L281.5 200.58L286.2 199.34L290.9 197.98L295.6 196.51L300.3 194.90L305 193.16L309.70000000000005 191.29L314.4 189.29L319.1 187.15L323.8 184.88L328.5 182.48L333.20000000000005 179.97L337.9 177.34L342.6 174.61L347.3 171.78L352 168.88L356.70000000000005 165.91L361.4 162.90L366.1 159.86L370.8 156.82L375.5 153.79L380.20000000000005 150.81L384.9 147.88L389.6 145.05L394.3 142.32L399 139.74L403.70000000000005 137.31L408.4 135.07L413.1 133.04L417.8 131.23L422.5 129.67L427.2 128.37L431.90000000000003 127.34L436.6 126.60L441.3 126.15L446 126.00L450.7 126.15L455.40000000000003 126.60L460.1 127.34L464.8 128.37L469.5 129.67L474.2 131.23L478.90000000000003 133.04L483.6 135.07L488.3 137.31L493 139.74L497.7 142.32L502.40000000000003 145.05L507.1 147.88L511.8 150.81L516.5 153.79L521.2 156.82L525.9000000000001 159.86L530.6 162.90L535.3 165.91L540 168.88L544.7 171.78L549.4000000000001 174.61L554.1 177.34L558.8 179.97L563.5 182.48L568.2 184.88L572.9000000000001 187.15L577.6 189.29L582.3 191.29L587 193.16L591.7 194.90L596.4000000000001 196.51L601.1 197.98L605.8 199.34L610.5 200.58L615.2 201.70L619.9000000000001 202.71L624.6 203.63L629.3 204.44L634 205.18L638.7 205.83L643.4000000000001 206.40L648.1 206.91L652.8 207.35L657.5 207.74L662.2 208.08L666.9000000000001 208.37L671.6 208.63L676.3000000000001 208.85L681 209.03L685.7 209.19L690.4 209.33L695.1 209.44L699.8000000000001 209.54L704.5 209.62L709.2 209.69L713.9 209.75L718.6 209.79L723.3000000000001 209.83L728 209.86" stroke="#8abaff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M164 210H728" stroke="#bdc9d9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M446 129V211" stroke="#bdc9d9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="446" y="230" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<text x="24" y="262" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="start">均匀量化</text>
+<path d="M164 256H728" stroke="#3b4757" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M164.00 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M201.60 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M239.20 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M276.80 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M314.40 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M352.00 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M389.60 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M427.20 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M464.80 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M502.40 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M540.00 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M577.60 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M615.20 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M652.80 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M690.40 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M728.00 244v24" stroke="#8abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="24" y="312" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="start">非均匀量化</text>
+<path d="M164 306H728" stroke="#3b4757" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M164.00 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M221.71 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M274.32 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M321.47 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M362.70 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M397.38 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M424.53 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M442.30 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M449.70 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M467.47 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M494.62 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M529.30 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M570.53 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M617.68 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M670.29 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M728.00 294v24" stroke="#ccb7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="24" y="360" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">靠近 0 的权重更常见，非均匀量化在这一区域分配了更密的刻度。</text>
+</svg>

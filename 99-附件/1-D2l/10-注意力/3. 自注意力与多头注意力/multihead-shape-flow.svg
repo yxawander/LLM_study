@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="329" viewBox="0 0 760 329" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">多头注意力的张量维度</title>
+<desc id="description">把 8 头改为 4 头，每头宽度由 64 增为 128，合头后的输出形状仍为 [2,5,512]。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="328" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">多头注意力的张量维度</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">固定批量 B = 2、序列长度 N = 5、隐藏宽度 D = 512。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">头数 H = 8 · 每头宽度 dₕ = 64</text>
+<rect x="24" y="122" width="219.33333333333334" height="68" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="133.66666666666669" y="150" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">三路投影</text>
+<text x="133.66666666666669" y="172" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[2, 5, 512]</text>
+<line x1="247.33333333333334" y1="156" x2="265.33333333333337" y2="156" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="270.33333333333337" y="122" width="219.33333333333334" height="68" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380.00000000000006" y="150" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">拆头并转置</text>
+<text x="380.00000000000006" y="172" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[2, 8, 5, 64]</text>
+<line x1="493.66666666666674" y1="156" x2="511.66666666666674" y2="156" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="516.6666666666667" y="122" width="219.33333333333334" height="68" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="626.3333333333334" y="150" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">每头分数 QKᵀ</text>
+<text x="626.3333333333334" y="172" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[2, 8, 5, 5]</text>
+<rect x="24" y="211" width="219.33333333333334" height="68" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="133.66666666666669" y="239" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">权重 Softmax</text>
+<text x="133.66666666666669" y="261" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[2, 8, 5, 5]</text>
+<line x1="247.33333333333334" y1="245" x2="265.33333333333337" y2="245" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="270.33333333333337" y="211" width="219.33333333333334" height="68" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="380.00000000000006" y="239" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">每头汇聚 AV</text>
+<text x="380.00000000000006" y="261" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[2, 8, 5, 64]</text>
+<line x1="493.66666666666674" y1="245" x2="511.66666666666674" y2="245" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="516.6666666666667" y="211" width="219.33333333333334" height="68" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="626.3333333333334" y="239" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">合头和输出投影</text>
+<text x="626.3333333333334" y="261" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[2, 5, 512]</text>
+<animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">头数 H = 4 · 每头宽度 dₕ = 128</text>
+<rect x="24" y="122" width="219.33333333333334" height="68" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="133.66666666666669" y="150" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">三路投影</text>
+<text x="133.66666666666669" y="172" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[2, 5, 512]</text>
+<line x1="247.33333333333334" y1="156" x2="265.33333333333337" y2="156" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="270.33333333333337" y="122" width="219.33333333333334" height="68" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380.00000000000006" y="150" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">拆头并转置</text>
+<text x="380.00000000000006" y="172" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[2, 4, 5, 128]</text>
+<line x1="493.66666666666674" y1="156" x2="511.66666666666674" y2="156" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="516.6666666666667" y="122" width="219.33333333333334" height="68" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="626.3333333333334" y="150" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">每头分数 QKᵀ</text>
+<text x="626.3333333333334" y="172" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[2, 4, 5, 5]</text>
+<rect x="24" y="211" width="219.33333333333334" height="68" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="133.66666666666669" y="239" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">权重 Softmax</text>
+<text x="133.66666666666669" y="261" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[2, 4, 5, 5]</text>
+<line x1="247.33333333333334" y1="245" x2="265.33333333333337" y2="245" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="270.33333333333337" y="211" width="219.33333333333334" height="68" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="380.00000000000006" y="239" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">每头汇聚 AV</text>
+<text x="380.00000000000006" y="261" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[2, 4, 5, 128]</text>
+<line x1="493.66666666666674" y1="245" x2="511.66666666666674" y2="245" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="516.6666666666667" y="211" width="219.33333333333334" height="68" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="626.3333333333334" y="239" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">合头和输出投影</text>
+<text x="626.3333333333334" y="261" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[2, 5, 512]</text>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+</g>
+<text x="24" y="311" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">拆分沿特征轴进行，每个头仍处理全部 5 个词元。</text>
+</svg>

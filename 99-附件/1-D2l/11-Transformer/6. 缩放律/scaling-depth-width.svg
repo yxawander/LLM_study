@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="332" viewBox="0 0 760 332" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">深度和宽度对 Block 参数量的影响</title>
+<desc id="description">以 12 层、宽 512 为基准。层数翻倍时 Block 参数量翻倍，宽度翻倍时增为四倍。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="331" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">深度和宽度对 Block 参数量的影响</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">稠密 Transformer 的非嵌入参数估算 N ≈ 12Ld²。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">基准：12 层，宽度 512，约 3,775 万</text>
+<text x="24" y="146" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">基准</text>
+<rect x="144" y="131" width="516" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="144" y="131" width="129" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="674" y="146" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">1×</text>
+<text x="24" y="194" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">深度翻倍</text>
+<rect x="144" y="179" width="516" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="144" y="179" width="258" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="194" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">2×</text>
+<text x="24" y="242" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">宽度翻倍</text>
+<rect x="144" y="227" width="516" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="144" y="227" width="516" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="242" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">4×</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">深度翻倍：24 层，宽度 512，约 7,550 万</text>
+<text x="24" y="146" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">基准</text>
+<rect x="144" y="131" width="516" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="144" y="131" width="129" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="146" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">1×</text>
+<text x="24" y="194" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">深度翻倍</text>
+<rect x="144" y="179" width="516" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="144" y="179" width="258" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="674" y="194" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">2×</text>
+<text x="24" y="242" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">宽度翻倍</text>
+<rect x="144" y="227" width="516" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="144" y="227" width="516" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="242" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">4×</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">宽度翻倍：12 层，宽度 1,024，约 1.51 亿</text>
+<text x="24" y="146" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">基准</text>
+<rect x="144" y="131" width="516" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="144" y="131" width="129" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="146" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">1×</text>
+<text x="24" y="194" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">深度翻倍</text>
+<rect x="144" y="179" width="516" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="144" y="179" width="258" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="194" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">2×</text>
+<text x="24" y="242" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">宽度翻倍</text>
+<rect x="144" y="227" width="516" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="144" y="227" width="516" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="674" y="242" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">4×</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<text x="24" y="314" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">绿色标出当前配置。词嵌入参数另计。</text>
+</svg>

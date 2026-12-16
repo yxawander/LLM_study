@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="367" viewBox="0 0 760 367" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">ViT 的图像块大小如何影响序列</title>
+<desc id="description">96×96 RGB 图像，块边长从 8 增到 32 时，图像块数从 144 减到 9，加入 CLS 后，单头分数元素数从 21025 减到 100。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="366" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">ViT 的图像块大小如何影响序列</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">固定输入 96 × 96 的 RGB 图像。块划分后展平，每个块再投影成词元。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">块边长 p = 8 · 12 × 12 网格</text>
+<rect x="24" y="119" width="222" height="222" rx="0" fill="#243751" stroke="#8abaff"/>
+<line x1="42.5" y1="119" x2="42.5" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="137.5" x2="246" y2="137.5" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="61" y1="119" x2="61" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="156" x2="246" y2="156" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="79.5" y1="119" x2="79.5" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="174.5" x2="246" y2="174.5" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="98" y1="119" x2="98" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="193" x2="246" y2="193" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="116.5" y1="119" x2="116.5" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="211.5" x2="246" y2="211.5" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="135" y1="119" x2="135" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="230" x2="246" y2="230" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="153.5" y1="119" x2="153.5" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="248.5" x2="246" y2="248.5" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="172" y1="119" x2="172" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="267" x2="246" y2="267" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="190.5" y1="119" x2="190.5" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="285.5" x2="246" y2="285.5" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="209" y1="119" x2="209" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="304" x2="246" y2="304" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="227.5" y1="119" x2="227.5" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="322.5" x2="246" y2="322.5" stroke="#8abaff" stroke-width="0.8"/>
+<rect x="24" y="119" width="18.5" height="18.5" rx="0" fill="#233e3b" stroke="#83d8bd"/>
+<rect x="285" y="119" width="451" height="42" rx="5" fill="#252c37" stroke="none"/>
+<text x="297" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">图像切块</text>
+<text x="587" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">规格</text>
+<line x1="285" y1="203" x2="736" y2="203" stroke="#3b4757" stroke-width="1"/>
+<text x="297" y="187" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">图像块数量 N</text>
+<text x="587" y="187" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">144</text>
+<line x1="285" y1="245" x2="736" y2="245" stroke="#3b4757" stroke-width="1"/>
+<text x="297" y="229" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">每块原始特征数</text>
+<text x="587" y="229" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">192</text>
+<rect x="285" y="246" width="451" height="40" rx="5" fill="#243751" stroke="none"/>
+<text x="297" y="271" fill="#8abaff" font-size="16" font-weight="650" text-anchor="start">加入 CLS 后的序列长度</text>
+<text x="587" y="271" fill="#8abaff" font-size="16" font-weight="400" text-anchor="start">145</text>
+<rect x="285" y="288" width="451" height="40" rx="5" fill="#233e3b" stroke="none"/>
+<text x="297" y="313" fill="#83d8bd" font-size="16" font-weight="650" text-anchor="start">每头分数元素数</text>
+<text x="587" y="313" fill="#83d8bd" font-size="16" font-weight="400" text-anchor="start">21,025</text>
+<animate attributeName="opacity" values="1;0;0;0;1" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">块边长 p = 16 · 6 × 6 网格</text>
+<rect x="24" y="119" width="222" height="222" rx="0" fill="#243751" stroke="#8abaff"/>
+<line x1="61" y1="119" x2="61" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="156" x2="246" y2="156" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="98" y1="119" x2="98" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="193" x2="246" y2="193" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="135" y1="119" x2="135" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="230" x2="246" y2="230" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="172" y1="119" x2="172" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="267" x2="246" y2="267" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="209" y1="119" x2="209" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="304" x2="246" y2="304" stroke="#8abaff" stroke-width="0.8"/>
+<rect x="24" y="119" width="37" height="37" rx="0" fill="#233e3b" stroke="#83d8bd"/>
+<rect x="285" y="119" width="451" height="42" rx="5" fill="#252c37" stroke="none"/>
+<text x="297" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">图像切块</text>
+<text x="587" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">规格</text>
+<line x1="285" y1="203" x2="736" y2="203" stroke="#3b4757" stroke-width="1"/>
+<text x="297" y="187" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">图像块数量 N</text>
+<text x="587" y="187" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">36</text>
+<line x1="285" y1="245" x2="736" y2="245" stroke="#3b4757" stroke-width="1"/>
+<text x="297" y="229" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">每块原始特征数</text>
+<text x="587" y="229" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">768</text>
+<rect x="285" y="246" width="451" height="40" rx="5" fill="#243751" stroke="none"/>
+<text x="297" y="271" fill="#8abaff" font-size="16" font-weight="650" text-anchor="start">加入 CLS 后的序列长度</text>
+<text x="587" y="271" fill="#8abaff" font-size="16" font-weight="400" text-anchor="start">37</text>
+<rect x="285" y="288" width="451" height="40" rx="5" fill="#233e3b" stroke="none"/>
+<text x="297" y="313" fill="#83d8bd" font-size="16" font-weight="650" text-anchor="start">每头分数元素数</text>
+<text x="587" y="313" fill="#83d8bd" font-size="16" font-weight="400" text-anchor="start">1,369</text>
+<animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">块边长 p = 24 · 4 × 4 网格</text>
+<rect x="24" y="119" width="222" height="222" rx="0" fill="#243751" stroke="#8abaff"/>
+<line x1="79.5" y1="119" x2="79.5" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="174.5" x2="246" y2="174.5" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="135" y1="119" x2="135" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="230" x2="246" y2="230" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="190.5" y1="119" x2="190.5" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="285.5" x2="246" y2="285.5" stroke="#8abaff" stroke-width="0.8"/>
+<rect x="24" y="119" width="55.5" height="55.5" rx="0" fill="#233e3b" stroke="#83d8bd"/>
+<rect x="285" y="119" width="451" height="42" rx="5" fill="#252c37" stroke="none"/>
+<text x="297" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">图像切块</text>
+<text x="587" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">规格</text>
+<line x1="285" y1="203" x2="736" y2="203" stroke="#3b4757" stroke-width="1"/>
+<text x="297" y="187" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">图像块数量 N</text>
+<text x="587" y="187" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">16</text>
+<line x1="285" y1="245" x2="736" y2="245" stroke="#3b4757" stroke-width="1"/>
+<text x="297" y="229" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">每块原始特征数</text>
+<text x="587" y="229" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">1728</text>
+<rect x="285" y="246" width="451" height="40" rx="5" fill="#243751" stroke="none"/>
+<text x="297" y="271" fill="#8abaff" font-size="16" font-weight="650" text-anchor="start">加入 CLS 后的序列长度</text>
+<text x="587" y="271" fill="#8abaff" font-size="16" font-weight="400" text-anchor="start">17</text>
+<rect x="285" y="288" width="451" height="40" rx="5" fill="#233e3b" stroke="none"/>
+<text x="297" y="313" fill="#83d8bd" font-size="16" font-weight="650" text-anchor="start">每头分数元素数</text>
+<text x="587" y="313" fill="#83d8bd" font-size="16" font-weight="400" text-anchor="start">289</text>
+<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="3">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">块边长 p = 32 · 3 × 3 网格</text>
+<rect x="24" y="119" width="222" height="222" rx="0" fill="#243751" stroke="#8abaff"/>
+<line x1="98" y1="119" x2="98" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="193" x2="246" y2="193" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="172" y1="119" x2="172" y2="341" stroke="#8abaff" stroke-width="0.8"/>
+<line x1="24" y1="267" x2="246" y2="267" stroke="#8abaff" stroke-width="0.8"/>
+<rect x="24" y="119" width="74" height="74" rx="0" fill="#233e3b" stroke="#83d8bd"/>
+<rect x="285" y="119" width="451" height="42" rx="5" fill="#252c37" stroke="none"/>
+<text x="297" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">图像切块</text>
+<text x="587" y="145" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">规格</text>
+<line x1="285" y1="203" x2="736" y2="203" stroke="#3b4757" stroke-width="1"/>
+<text x="297" y="187" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">图像块数量 N</text>
+<text x="587" y="187" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">9</text>
+<line x1="285" y1="245" x2="736" y2="245" stroke="#3b4757" stroke-width="1"/>
+<text x="297" y="229" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">每块原始特征数</text>
+<text x="587" y="229" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">3072</text>
+<rect x="285" y="246" width="451" height="40" rx="5" fill="#243751" stroke="none"/>
+<text x="297" y="271" fill="#8abaff" font-size="16" font-weight="650" text-anchor="start">加入 CLS 后的序列长度</text>
+<text x="587" y="271" fill="#8abaff" font-size="16" font-weight="400" text-anchor="start">10</text>
+<rect x="285" y="288" width="451" height="40" rx="5" fill="#233e3b" stroke="none"/>
+<text x="297" y="313" fill="#83d8bd" font-size="16" font-weight="650" text-anchor="start">每头分数元素数</text>
+<text x="587" y="313" fill="#83d8bd" font-size="16" font-weight="400" text-anchor="start">100</text>
+<animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">LoRA 的两条计算路径</title>
+<desc id="description">输入同时进入冻结的原始线性层和可训练的低秩分支。两路输出相加。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="369" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">LoRA 的两条计算路径</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">输入同时进入冻结的原始线性层和可训练的低秩分支。两路输出相加。</text>
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">r = 8，输入和输出均为 4096 维</text>
+<rect x="24" y="172" width="103" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="75.5" y="204" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">输入 x</text>
+<text x="75.5" y="226" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">4096 维</text>
+<path d="M127 210H150V160H176" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M150 210V260H176" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="178" y="125" width="365" height="70" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="360.5" y="154" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">冻结的原始权重 W₀</text>
+<text x="360.5" y="176" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">4096 × 4096</text>
+<rect x="178" y="225" width="120" height="70" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="238" y="254" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">降维 A</text>
+<text x="238" y="276" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">8 × 4096</text>
+<path d="M299 260H320" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="322" y="225" width="120" height="70" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="382" y="254" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">升维 B</text>
+<text x="382" y="276" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">4096 × 8</text>
+<path d="M443 260H464" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="466" y="225" width="77" height="70" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="504.5" y="266" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">α / r</text>
+<path d="M544 160H580V190" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M544 260H580V230" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<circle cx="580" cy="210" r="17" fill="#233e3b"/>
+<text x="580" y="216" fill="#83d8bd" font-size="21" font-weight="650" text-anchor="middle">+</text>
+<path d="M598 210H630" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="632" y="172" width="104" height="76" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="684" y="204" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">输出 y</text>
+<text x="684" y="226" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">4096 维</text>
+<text x="24" y="338" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">y = W₀x + (α / r) B(Ax)，训练时只更新 A 和 B。</text>
+</svg>

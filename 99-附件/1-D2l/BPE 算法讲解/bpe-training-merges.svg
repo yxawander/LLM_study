@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="392" viewBox="0 0 760 392" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">BPE 训练：从字符到子词</title>
+<desc id="description">加权语料为 low×5、lower×3、lowest×2。四轮依次学习 lo、low、lowe、lower；词表从 7 增至 11，语料总 Token 数从 42 降到 14。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="391" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">BPE 训练：从字符到子词</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">每轮合并当前加权频次最高的相邻对，原有 Token 保留在词表。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">字符初始化</text>
+<rect x="24" y="119" width="712" height="41" rx="5" fill="#252c37" stroke="none"/>
+<text x="36" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">单词</text>
+<text x="182" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">出现次数</text>
+<text x="314" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">当前 Token 序列</text>
+<line x1="24" y1="201" x2="736" y2="201" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">low</text>
+<text x="182" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">5</text>
+<text x="314" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">l o w</text>
+<line x1="24" y1="242" x2="736" y2="242" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lower</text>
+<text x="182" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">3</text>
+<text x="314" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">l o w e r</text>
+<line x1="24" y1="283" x2="736" y2="283" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lowest</text>
+<text x="182" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">2</text>
+<text x="314" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">l o w e s t</text>
+<rect x="24" y="300" width="349.5" height="57" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="322.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">词表大小</text>
+<text x="198.75" y="344.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">7</text>
+<rect x="386.5" y="300" width="349.5" height="57" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="561.25" y="322.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">语料总 Token 数</text>
+<text x="561.25" y="344.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">42</text>
+<animate attributeName="opacity" values="1;0;0;0;0;1" keyTimes="0;0.2;0.4;0.6;0.8;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 1 轮 · l + o → lo · 频次 10</text>
+<rect x="24" y="119" width="712" height="41" rx="5" fill="#252c37" stroke="none"/>
+<text x="36" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">单词</text>
+<text x="182" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">出现次数</text>
+<text x="314" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">当前 Token 序列</text>
+<line x1="24" y1="201" x2="736" y2="201" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">low</text>
+<text x="182" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">5</text>
+<text x="314" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lo w</text>
+<line x1="24" y1="242" x2="736" y2="242" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lower</text>
+<text x="182" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">3</text>
+<text x="314" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lo w e r</text>
+<line x1="24" y1="283" x2="736" y2="283" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lowest</text>
+<text x="182" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">2</text>
+<text x="314" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lo w e s t</text>
+<rect x="24" y="300" width="349.5" height="57" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="322.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">词表大小</text>
+<text x="198.75" y="344.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">8</text>
+<rect x="386.5" y="300" width="349.5" height="57" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="561.25" y="322.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">语料总 Token 数</text>
+<text x="561.25" y="344.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">32</text>
+<animate attributeName="opacity" values="0;1;0;0;0;0" keyTimes="0;0.2;0.4;0.6;0.8;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 2 轮 · lo + w → low · 频次 10</text>
+<rect x="24" y="119" width="712" height="41" rx="5" fill="#252c37" stroke="none"/>
+<text x="36" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">单词</text>
+<text x="182" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">出现次数</text>
+<text x="314" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">当前 Token 序列</text>
+<line x1="24" y1="201" x2="736" y2="201" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">low</text>
+<text x="182" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">5</text>
+<text x="314" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">low</text>
+<line x1="24" y1="242" x2="736" y2="242" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lower</text>
+<text x="182" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">3</text>
+<text x="314" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">low e r</text>
+<line x1="24" y1="283" x2="736" y2="283" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lowest</text>
+<text x="182" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">2</text>
+<text x="314" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">low e s t</text>
+<rect x="24" y="300" width="349.5" height="57" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="322.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">词表大小</text>
+<text x="198.75" y="344.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">9</text>
+<rect x="386.5" y="300" width="349.5" height="57" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="561.25" y="322.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">语料总 Token 数</text>
+<text x="561.25" y="344.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">22</text>
+<animate attributeName="opacity" values="0;0;1;0;0;0" keyTimes="0;0.2;0.4;0.6;0.8;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="3">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 3 轮 · low + e → lowe · 频次 5</text>
+<rect x="24" y="119" width="712" height="41" rx="5" fill="#252c37" stroke="none"/>
+<text x="36" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">单词</text>
+<text x="182" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">出现次数</text>
+<text x="314" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">当前 Token 序列</text>
+<line x1="24" y1="201" x2="736" y2="201" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">low</text>
+<text x="182" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">5</text>
+<text x="314" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">low</text>
+<line x1="24" y1="242" x2="736" y2="242" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lower</text>
+<text x="182" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">3</text>
+<text x="314" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lowe r</text>
+<line x1="24" y1="283" x2="736" y2="283" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lowest</text>
+<text x="182" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">2</text>
+<text x="314" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lowe s t</text>
+<rect x="24" y="300" width="349.5" height="57" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="322.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">词表大小</text>
+<text x="198.75" y="344.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">10</text>
+<rect x="386.5" y="300" width="349.5" height="57" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="561.25" y="322.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">语料总 Token 数</text>
+<text x="561.25" y="344.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">17</text>
+<animate attributeName="opacity" values="0;0;0;1;0;0" keyTimes="0;0.2;0.4;0.6;0.8;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="4">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 4 轮 · lowe + r → lower · 频次 3</text>
+<rect x="24" y="119" width="712" height="41" rx="5" fill="#252c37" stroke="none"/>
+<text x="36" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">单词</text>
+<text x="182" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">出现次数</text>
+<text x="314" y="144.5" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">当前 Token 序列</text>
+<line x1="24" y1="201" x2="736" y2="201" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">low</text>
+<text x="182" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">5</text>
+<text x="314" y="185.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">low</text>
+<line x1="24" y1="242" x2="736" y2="242" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lower</text>
+<text x="182" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">3</text>
+<text x="314" y="226.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lower</text>
+<line x1="24" y1="283" x2="736" y2="283" stroke="#3b4757" stroke-width="1"/>
+<text x="36" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lowest</text>
+<text x="182" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">2</text>
+<text x="314" y="267.5" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">lowe s t</text>
+<rect x="24" y="300" width="349.5" height="57" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="322.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">词表大小</text>
+<text x="198.75" y="344.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">11</text>
+<rect x="386.5" y="300" width="349.5" height="57" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="561.25" y="322.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">语料总 Token 数</text>
+<text x="561.25" y="344.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">14</text>
+<animate attributeName="opacity" values="0;0;0;0;1;0" keyTimes="0;0.2;0.4;0.6;0.8;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
+</g>
+</svg>

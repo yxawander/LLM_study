@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="282" viewBox="0 0 760 282" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">REINFORCE 的一次更新</title>
+<desc id="description">先用当前策略采样完整轨迹，再用每一步的实际回报估计策略梯度。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="281" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">REINFORCE 的一次更新</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">先用当前策略采样完整轨迹，再用每一步的实际回报估计策略梯度。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 1 步　采样一个回合</text>
+<rect x="24" y="130" width="157" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="102.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">采样轨迹</text>
+<text x="102.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">当前策略 π</text>
+<path d="M185 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="209" y="130" width="157" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="287.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回算回报</text>
+<text x="287.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Gₜ = rₜ₊₁ + γGₜ₊₁</text>
+<path d="M370 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="394" y="130" width="157" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="472.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">构造损失</text>
+<text x="472.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">−Σ Gₜ log π(aₜ | sₜ)</text>
+<path d="M555 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="579" y="130" width="157" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="657.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">更新策略</text>
+<text x="657.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">反向传播</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">记录各步的状态、动作和奖励，一直采样到本回合结束。</text>
+<animate attributeName="opacity" values="1;0;0;0;1" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 2 步　从轨迹末端回算回报</text>
+<rect x="24" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="102.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">采样轨迹</text>
+<text x="102.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">当前策略 π</text>
+<path d="M185 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="209" y="130" width="157" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="287.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回算回报</text>
+<text x="287.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Gₜ = rₜ₊₁ + γGₜ₊₁</text>
+<path d="M370 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="394" y="130" width="157" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="472.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">构造损失</text>
+<text x="472.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">−Σ Gₜ log π(aₜ | sₜ)</text>
+<path d="M555 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="579" y="130" width="157" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="657.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">更新策略</text>
+<text x="657.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">反向传播</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">当前回报等于这一步的奖励加上后续回报的折扣值。</text>
+<animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 3 步　用回报加权对数概率</text>
+<rect x="24" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="102.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">采样轨迹</text>
+<text x="102.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">当前策略 π</text>
+<path d="M185 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="209" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="287.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回算回报</text>
+<text x="287.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Gₜ = rₜ₊₁ + γGₜ₊₁</text>
+<path d="M370 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="394" y="130" width="157" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="472.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">构造损失</text>
+<text x="472.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">−Σ Gₜ log π(aₜ | sₜ)</text>
+<path d="M555 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="579" y="130" width="157" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="657.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">更新策略</text>
+<text x="657.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">反向传播</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">当前动作的对数概率由该步回报加权。图中损失写法取 γ = 1。</text>
+<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="3">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 4 步　沿梯度更新策略</text>
+<rect x="24" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="102.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">采样轨迹</text>
+<text x="102.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">当前策略 π</text>
+<path d="M185 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="209" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="287.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回算回报</text>
+<text x="287.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Gₜ = rₜ₊₁ + γGₜ₊₁</text>
+<path d="M370 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="394" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="472.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">构造损失</text>
+<text x="472.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">−Σ Gₜ log π(aₜ | sₜ)</text>
+<path d="M555 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="579" y="130" width="157" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="657.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">更新策略</text>
+<text x="657.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">反向传播</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">优化器更新策略网络参数，下一回合使用更新后的策略。</text>
+<animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="342" viewBox="0 0 760 342" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Pre-Norm Transformer Block 的残差流</title>
+<desc id="description">第一条残差支路把 X 加到注意力输出得到 H，第二条把 H 加到逐位置 FFN 输出得到 Y。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="341" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">Pre-Norm Transformer Block 的残差流</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">每个子层先做规范化，再将结果加回残差流。</text>
+<rect x="24" y="85" width="157.75" height="63" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="102.875" y="110.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">输入 X</text>
+<text x="102.875" y="132.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[B, T, d]</text>
+<line x1="185.75" y1="116.5" x2="203.75" y2="116.5" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="208.75" y="85" width="157.75" height="63" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="287.625" y="121.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Norm 1</text>
+<line x1="370.5" y1="116.5" x2="388.5" y2="116.5" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="393.5" y="85" width="157.75" height="63" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="472.375" y="121.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">多头注意力</text>
+<line x1="555.25" y1="116.5" x2="573.25" y2="116.5" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="578.25" y="85" width="157.75" height="63" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="657.125" y="110.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">相加得 H</text>
+<text x="657.125" y="132.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[B, T, d]</text>
+<path d="M 105 148 V 171 H 656 V 150" fill="none" stroke="#8abaff" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="24" y="205" width="157.75" height="63" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="102.875" y="230.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">残差 H</text>
+<text x="102.875" y="252.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[B, T, d]</text>
+<line x1="185.75" y1="236.5" x2="203.75" y2="236.5" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="208.75" y="205" width="157.75" height="63" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="287.625" y="241.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Norm 2</text>
+<line x1="370.5" y1="236.5" x2="388.5" y2="236.5" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="393.5" y="205" width="157.75" height="63" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="472.375" y="241.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">逐位置 FFN</text>
+<line x1="555.25" y1="236.5" x2="573.25" y2="236.5" stroke="#bdc9d9" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="578.25" y="205" width="157.75" height="63" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="657.125" y="230.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">相加得 Y</text>
+<text x="657.125" y="252.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[B, T, d]</text>
+<path d="M 105 268 V 291 H 656 V 270" fill="none" stroke="#83d8bd" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<text x="24" y="324" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">虚线表示恒等残差路径。输入和输出保持相同形状。</text>
+</svg>

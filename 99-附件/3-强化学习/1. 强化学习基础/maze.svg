@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="358" viewBox="0 0 760 358" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">同一环境中的三种反馈</title>
+<desc id="description">圆点 A 表示智能体。向右进入空格、撞墙和到达终点会得到不同奖励。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="357" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">同一环境中的三种反馈</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">圆点 A 表示智能体。向右进入空格、撞墙和到达终点会得到不同奖励。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 1 步　向右移动</text>
+<rect x="24" y="126" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="125" y="126" width="95" height="48" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<rect x="226" y="126" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="24" y="180" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="125" y="180" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="226" y="180" width="95" height="48" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<rect x="24" y="234" width="95" height="48" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<rect x="125" y="234" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="226" y="234" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="172.5" y="156" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">墙</text>
+<text x="71.5" y="210" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">起点</text>
+<text x="273.5" y="210" fill="#83d8bd" font-size="16" font-weight="650" text-anchor="middle">终点</text>
+<circle cx="172.5" cy="204" r="17" fill="#8abaff"/>
+<text x="172.5" y="210" fill="#1f232a" font-size="17" font-weight="650" text-anchor="middle">A</text>
+<path d="M93 204H151" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="349" y="126" width="387" height="72" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="542.5" y="156" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">本步奖励</text>
+<text x="542.5" y="178" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">+1</text>
+<rect x="349" y="210" width="387" height="72" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="542.5" y="240" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">状态变化</text>
+<text x="542.5" y="262" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">进入右侧空格</text>
+<text x="24" y="326" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">智能体前进一步，获得 1 分。</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 2 步　向上撞墙</text>
+<rect x="24" y="126" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="125" y="126" width="95" height="48" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<rect x="226" y="126" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="24" y="180" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="125" y="180" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="226" y="180" width="95" height="48" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<rect x="24" y="234" width="95" height="48" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<rect x="125" y="234" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="226" y="234" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="172.5" y="156" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">墙</text>
+<text x="71.5" y="210" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">起点</text>
+<text x="273.5" y="210" fill="#83d8bd" font-size="16" font-weight="650" text-anchor="middle">终点</text>
+<circle cx="172.5" cy="204" r="17" fill="#8abaff"/>
+<text x="172.5" y="210" fill="#1f232a" font-size="17" font-weight="650" text-anchor="middle">A</text>
+<path d="M172.5 185V163" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="349" y="126" width="387" height="72" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="542.5" y="156" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">本步奖励</text>
+<text x="542.5" y="178" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">−1</text>
+<rect x="349" y="210" width="387" height="72" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="542.5" y="240" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">状态变化</text>
+<text x="542.5" y="262" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">仍在原来的位置</text>
+<text x="24" y="326" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">上方是墙。动作没有改变位置，但智能体损失了 1 分。</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 3 步　向右到达终点</text>
+<rect x="24" y="126" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="125" y="126" width="95" height="48" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<rect x="226" y="126" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="24" y="180" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="125" y="180" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="226" y="180" width="95" height="48" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<rect x="24" y="234" width="95" height="48" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<rect x="125" y="234" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<rect x="226" y="234" width="95" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="172.5" y="156" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">墙</text>
+<text x="71.5" y="210" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">起点</text>
+<circle cx="273.5" cy="204" r="17" fill="#8abaff"/>
+<text x="273.5" y="210" fill="#1f232a" font-size="17" font-weight="650" text-anchor="middle">A</text>
+<path d="M172.5 204H252" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="349" y="126" width="387" height="72" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="542.5" y="156" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">本步奖励</text>
+<text x="542.5" y="178" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">+100</text>
+<rect x="349" y="210" width="387" height="72" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="542.5" y="240" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">状态变化</text>
+<text x="542.5" y="262" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">本回合结束</text>
+<text x="24" y="326" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">智能体进入终点，获得 100 分，轨迹在这里结束。</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+</svg>

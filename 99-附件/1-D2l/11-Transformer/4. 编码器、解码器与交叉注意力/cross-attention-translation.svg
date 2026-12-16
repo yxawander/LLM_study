@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="342" viewBox="0 0 760 342" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">交叉注意力中的翻译对齐示意</title>
+<desc id="description">源序列的 K、V 固定。预测 love、deep、learning 的目标位置可分别更多关注喜欢、深度、学习。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="341" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">交叉注意力中的翻译对齐示意</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">Encoder 提供固定的源句 K、V，Decoder 每个目标位置提供自己的 Q。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="101" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">源词元（K、V）</text>
+<rect x="24" y="111" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="110" y="141" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">我</text>
+<rect x="204" y="111" width="172" height="50" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="290" y="141" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">喜欢</text>
+<rect x="384" y="111" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="470" y="141" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">深度</text>
+<rect x="564" y="111" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="650" y="141" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">学习</text>
+<line x1="290" y1="223" x2="290" y2="166" stroke="#bdc9d9" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="4 4"/>
+<rect x="24" y="225" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="110" y="255" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">I</text>
+<rect x="204" y="225" width="172" height="50" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="290" y="255" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">love</text>
+<rect x="384" y="225" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="470" y="255" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">deep</text>
+<rect x="564" y="225" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="650" y="255" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">learning</text>
+<text x="24" y="298" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">目标预测位置（Q 来自 Decoder 状态）</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="101" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">源词元（K、V）</text>
+<rect x="24" y="111" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="110" y="141" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">我</text>
+<rect x="204" y="111" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="290" y="141" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">喜欢</text>
+<rect x="384" y="111" width="172" height="50" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="470" y="141" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">深度</text>
+<rect x="564" y="111" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="650" y="141" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">学习</text>
+<line x1="470" y1="223" x2="470" y2="166" stroke="#bdc9d9" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="4 4"/>
+<rect x="24" y="225" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="110" y="255" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">I</text>
+<rect x="204" y="225" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="290" y="255" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">love</text>
+<rect x="384" y="225" width="172" height="50" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="470" y="255" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">deep</text>
+<rect x="564" y="225" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="650" y="255" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">learning</text>
+<text x="24" y="298" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">目标预测位置（Q 来自 Decoder 状态）</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="101" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">源词元（K、V）</text>
+<rect x="24" y="111" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="110" y="141" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">我</text>
+<rect x="204" y="111" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="290" y="141" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">喜欢</text>
+<rect x="384" y="111" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="470" y="141" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">深度</text>
+<rect x="564" y="111" width="172" height="50" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="650" y="141" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">学习</text>
+<line x1="650" y1="223" x2="650" y2="166" stroke="#bdc9d9" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="4 4"/>
+<rect x="24" y="225" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="110" y="255" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">I</text>
+<rect x="204" y="225" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="290" y="255" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">love</text>
+<rect x="384" y="225" width="172" height="50" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="470" y="255" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">deep</text>
+<rect x="564" y="225" width="172" height="50" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="650" y="255" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">learning</text>
+<text x="24" y="298" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">目标预测位置（Q 来自 Decoder 状态）</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<text x="24" y="324" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">虚线标出该目标位置可能更重视的源词元。</text>
+</svg>

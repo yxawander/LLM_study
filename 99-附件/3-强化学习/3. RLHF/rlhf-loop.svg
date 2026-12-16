@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="282" viewBox="0 0 760 282" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">从语言模型采样到更新策略</title>
+<desc id="description">在经典 PPO-RLHF 训练中，奖励分数与参考策略共同影响每一步的学习信号。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="281" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">从语言模型采样到更新策略</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">在经典 PPO-RLHF 训练中，奖励分数与参考策略共同影响每一步的学习信号。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 1 步　按当前策略生成回答</text>
+<rect x="24" y="130" width="157" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="102.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">生成回答</text>
+<text x="102.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Policy</text>
+<path d="M185 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="209" y="130" width="157" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="287.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">构造奖励</text>
+<text x="287.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">RM + Reference</text>
+<path d="M370 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="394" y="130" width="157" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="472.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">估计优势</text>
+<text x="472.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Critic + GAE</text>
+<path d="M555 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="579" y="130" width="157" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="657.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">更新参数</text>
+<text x="657.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">PPO</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">保留采样时每一步的对数概率，后续用它计算新旧策略的概率比。</text>
+<animate attributeName="opacity" values="1;0;0;0;1" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 2 步　把评分与 KL 惩罚合并</text>
+<rect x="24" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="102.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">生成回答</text>
+<text x="102.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Policy</text>
+<path d="M185 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="209" y="130" width="157" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="287.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">构造奖励</text>
+<text x="287.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">RM + Reference</text>
+<path d="M370 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="394" y="130" width="157" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="472.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">估计优势</text>
+<text x="472.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Critic + GAE</text>
+<path d="M555 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="579" y="130" width="157" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="657.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">更新参数</text>
+<text x="657.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">PPO</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">每一步加入偏离参考策略的惩罚，最后一个有效位置再加入回答评分。</text>
+<animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 3 步　根据状态价值估计优势</text>
+<rect x="24" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="102.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">生成回答</text>
+<text x="102.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Policy</text>
+<path d="M185 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="209" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="287.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">构造奖励</text>
+<text x="287.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">RM + Reference</text>
+<path d="M370 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="394" y="130" width="157" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="472.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">估计优势</text>
+<text x="472.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Critic + GAE</text>
+<path d="M555 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="579" y="130" width="157" height="76" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="657.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">更新参数</text>
+<text x="657.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">PPO</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">用状态价值和奖励递推优势，再构造价值模型的训练目标。</text>
+<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="3">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">第 4 步　更新策略和价值模型</text>
+<rect x="24" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="102.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">生成回答</text>
+<text x="102.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Policy</text>
+<path d="M185 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="209" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="287.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">构造奖励</text>
+<text x="287.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">RM + Reference</text>
+<path d="M370 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="394" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="472.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">估计优势</text>
+<text x="472.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Critic + GAE</text>
+<path d="M555 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="579" y="130" width="157" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="657.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">更新参数</text>
+<text x="657.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">PPO</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">奖励模型和参考模型保持冻结，下一轮用更新后的策略采样。</text>
+<animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+</svg>

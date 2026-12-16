@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="316" viewBox="0 0 760 316" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">从 Prefill 到 Decode 的 KV Cache</title>
+<desc id="description">预填充写入 I 和 love 两个位置。随后依次追加 deep、learning、very 的 K、V。每一轮生成的词元在下一轮才写进缓存。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="315" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">从 Prefill 到 Decode 的 KV Cache</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">绿色表示本轮写入，蓝色表示历史缓存。每个位置都保存 K 和 V。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">Prefill · 输入 I love · 缓存长度 2</text>
+<rect x="24" y="128" width="132.8" height="73" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="90.4" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">I</text>
+<text x="90.4" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="168.8" y="128" width="132.8" height="73" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="235.20000000000002" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">love</text>
+<text x="235.20000000000002" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="313.6" y="128" width="132.8" height="73" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="380" y="169.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">·</text>
+<rect x="458.40000000000003" y="128" width="132.8" height="73" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="524.8000000000001" y="169.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">·</text>
+<rect x="603.2" y="128" width="132.8" height="73" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="669.6" y="169.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">·</text>
+<text x="24" y="251" fill="#83d8bd" font-size="18" font-weight="650" text-anchor="start">本轮预测：deep</text>
+<animate attributeName="opacity" values="1;0;0;0;1" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">Decode 1 · 输入 deep · 缓存长度 3</text>
+<rect x="24" y="128" width="132.8" height="73" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="90.4" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">I</text>
+<text x="90.4" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="168.8" y="128" width="132.8" height="73" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="235.20000000000002" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">love</text>
+<text x="235.20000000000002" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="313.6" y="128" width="132.8" height="73" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="380" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">deep</text>
+<text x="380" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="458.40000000000003" y="128" width="132.8" height="73" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="524.8000000000001" y="169.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">·</text>
+<rect x="603.2" y="128" width="132.8" height="73" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="669.6" y="169.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">·</text>
+<text x="24" y="251" fill="#83d8bd" font-size="18" font-weight="650" text-anchor="start">本轮预测：learning</text>
+<animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">Decode 2 · 输入 learning · 缓存长度 4</text>
+<rect x="24" y="128" width="132.8" height="73" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="90.4" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">I</text>
+<text x="90.4" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="168.8" y="128" width="132.8" height="73" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="235.20000000000002" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">love</text>
+<text x="235.20000000000002" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="313.6" y="128" width="132.8" height="73" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">deep</text>
+<text x="380" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="458.40000000000003" y="128" width="132.8" height="73" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="524.8000000000001" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">learning</text>
+<text x="524.8000000000001" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="603.2" y="128" width="132.8" height="73" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="669.6" y="169.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">·</text>
+<text x="24" y="251" fill="#83d8bd" font-size="18" font-weight="650" text-anchor="start">本轮预测：very</text>
+<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="3">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">Decode 3 · 输入 very · 缓存长度 5</text>
+<rect x="24" y="128" width="132.8" height="73" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="90.4" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">I</text>
+<text x="90.4" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="168.8" y="128" width="132.8" height="73" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="235.20000000000002" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">love</text>
+<text x="235.20000000000002" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="313.6" y="128" width="132.8" height="73" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">deep</text>
+<text x="380" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="458.40000000000003" y="128" width="132.8" height="73" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="524.8000000000001" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">learning</text>
+<text x="524.8000000000001" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<rect x="603.2" y="128" width="132.8" height="73" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="669.6" y="158.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">very</text>
+<text x="669.6" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K / V</text>
+<text x="24" y="251" fill="#83d8bd" font-size="18" font-weight="650" text-anchor="start">本轮预测：much</text>
+<animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.25;0.5;0.75;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+</g>
+<text x="24" y="298" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">预测结果在下一轮作为输入时，才会写入它的 K、V。</text>
+</svg>

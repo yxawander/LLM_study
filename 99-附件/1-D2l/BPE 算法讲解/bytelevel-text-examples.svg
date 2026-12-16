@@ -1,0 +1,355 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, Segoe UI Emoji, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">不同文本的 ByteLevel 映射</title>
+<desc id="description">每秒轮播一个示例。先把原始文本编码为 UTF-8 字节，再把每个字节映射为一个可逆的字符。首例我爱学习有 12 个字节，映射为 12 个字符。空格映射为 Ġ，换行映射为 Ċ。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="429" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">不同文本的 ByteLevel 映射</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">先做 UTF-8 编码，再将每个字节映射为一个可显示字符。</text>
+<text x="24" y="93" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">原始文本</text>
+<line x1="24" y1="306" x2="736" y2="306" stroke="#3b4757" stroke-width="1"/>
+<g opacity="1" data-frame="0">
+<rect x="24" y="103" width="712" height="53" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="40" y="136" fill="#f0f4fa" font-size="22" font-weight="650" text-anchor="start">我爱学习</text>
+<text x="24" y="186" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">UTF-8 字节（十进制）</text>
+<rect x="24" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="50.45833333333333" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">230</text>
+<text x="50.45833333333333" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="24" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="50.45833333333333" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">æ</text>
+<rect x="83.91666666666666" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="110.37499999999999" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">136</text>
+<text x="110.37499999999999" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="83.91666666666666" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="110.37499999999999" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">Ī</text>
+<rect x="143.83333333333331" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="170.29166666666666" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">145</text>
+<text x="170.29166666666666" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="143.83333333333331" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="170.29166666666666" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">ĳ</text>
+<rect x="203.75" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="230.20833333333334" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">231</text>
+<text x="230.20833333333334" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="203.75" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="230.20833333333334" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">ç</text>
+<rect x="263.66666666666663" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="290.12499999999994" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">136</text>
+<text x="290.12499999999994" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="263.66666666666663" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="290.12499999999994" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">Ī</text>
+<rect x="323.5833333333333" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="350.04166666666663" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">177</text>
+<text x="350.04166666666663" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="323.5833333333333" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="350.04166666666663" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">±</text>
+<rect x="383.5" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="409.9583333333333" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">229</text>
+<text x="409.9583333333333" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="383.5" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="409.9583333333333" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">å</text>
+<rect x="443.41666666666663" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="469.87499999999994" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">173</text>
+<text x="469.87499999999994" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="443.41666666666663" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="469.87499999999994" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">Ń</text>
+<rect x="503.3333333333333" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="529.7916666666666" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">166</text>
+<text x="529.7916666666666" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="503.3333333333333" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="529.7916666666666" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">¦</text>
+<rect x="563.25" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="589.7083333333334" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">228</text>
+<text x="589.7083333333334" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="563.25" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="589.7083333333334" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">ä</text>
+<rect x="623.1666666666666" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="649.625" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">185</text>
+<text x="649.625" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="623.1666666666666" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="649.625" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">¹</text>
+<rect x="683.0833333333333" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="709.5416666666666" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">160</text>
+<text x="709.5416666666666" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="683.0833333333333" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="709.5416666666666" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">ł</text>
+<text x="24" y="324" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">ByteLevel 映射结果</text>
+<text x="24" y="355" fill="#f0f4fa" font-size="24" font-weight="650" text-anchor="start">æĪĳçĪ±åŃ¦ä¹ł</text>
+<text x="736" y="355" fill="#bdc9d9" font-size="16" font-weight="400" text-anchor="end">12 个字节 → 12 个映射字符</text>
+<rect x="24" y="381" width="130" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="89" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">Hello World</text>
+<rect x="162" y="381" width="115" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="219.5" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">你好世界</text>
+<rect x="285" y="381" width="115" height="30" rx="15" fill="#233e3b" stroke="#83d8bd"/>
+<text x="342.5" y="401" fill="#83d8bd" font-size="14" font-weight="650" text-anchor="middle">我爱学习</text>
+<rect x="408" y="381" width="60" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="438" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">😀</text>
+<rect x="476" y="381" width="150" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="551" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">Hello\nWorld</text>
+<animate attributeName="opacity" values="1;0;0;0;0;1" keyTimes="0;0.2;0.4;0.6;0.8;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<rect x="24" y="103" width="712" height="53" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="40" y="136" fill="#f0f4fa" font-size="22" font-weight="650" text-anchor="start">😀</text>
+<text x="24" y="186" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">UTF-8 字节（十进制）</text>
+<rect x="24" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="50.45833333333333" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">240</text>
+<text x="50.45833333333333" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="24" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="50.45833333333333" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">ð</text>
+<rect x="83.91666666666666" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="110.37499999999999" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">159</text>
+<text x="110.37499999999999" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="83.91666666666666" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="110.37499999999999" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">Ł</text>
+<rect x="143.83333333333331" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="170.29166666666666" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">152</text>
+<text x="170.29166666666666" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="143.83333333333331" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="170.29166666666666" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">ĺ</text>
+<rect x="203.75" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="230.20833333333334" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">128</text>
+<text x="230.20833333333334" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="203.75" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="230.20833333333334" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">Ģ</text>
+<text x="24" y="324" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">ByteLevel 映射结果</text>
+<text x="24" y="355" fill="#f0f4fa" font-size="24" font-weight="650" text-anchor="start">ðŁĺĢ</text>
+<text x="736" y="355" fill="#bdc9d9" font-size="16" font-weight="400" text-anchor="end">4 个字节 → 4 个映射字符</text>
+<rect x="24" y="381" width="130" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="89" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">Hello World</text>
+<rect x="162" y="381" width="115" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="219.5" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">你好世界</text>
+<rect x="285" y="381" width="115" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="342.5" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">我爱学习</text>
+<rect x="408" y="381" width="60" height="30" rx="15" fill="#233e3b" stroke="#83d8bd"/>
+<text x="438" y="401" fill="#83d8bd" font-size="14" font-weight="650" text-anchor="middle">😀</text>
+<rect x="476" y="381" width="150" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="551" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">Hello\nWorld</text>
+<animate attributeName="opacity" values="0;1;0;0;0;0" keyTimes="0;0.2;0.4;0.6;0.8;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<rect x="24" y="103" width="712" height="53" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="40" y="136" fill="#f0f4fa" font-size="22" font-weight="650" text-anchor="start">Hello\nWorld</text>
+<text x="24" y="186" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">UTF-8 字节（十进制）</text>
+<rect x="24" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="50.45833333333333" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">72</text>
+<text x="50.45833333333333" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="24" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="50.45833333333333" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">H</text>
+<rect x="83.91666666666666" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="110.37499999999999" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">101</text>
+<text x="110.37499999999999" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="83.91666666666666" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="110.37499999999999" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">e</text>
+<rect x="143.83333333333331" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="170.29166666666666" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">108</text>
+<text x="170.29166666666666" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="143.83333333333331" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="170.29166666666666" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">l</text>
+<rect x="203.75" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="230.20833333333334" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">108</text>
+<text x="230.20833333333334" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="203.75" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="230.20833333333334" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">l</text>
+<rect x="263.66666666666663" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="290.12499999999994" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">111</text>
+<text x="290.12499999999994" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="263.66666666666663" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="290.12499999999994" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">o</text>
+<rect x="323.5833333333333" y="197" width="52.916666666666664" height="32" rx="6" fill="#42372b" stroke="#ffd281"/>
+<text x="350.04166666666663" y="219" fill="#ffd281" font-size="16" font-weight="650" text-anchor="middle">10</text>
+<text x="350.04166666666663" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="323.5833333333333" y="257" width="52.916666666666664" height="39" rx="6" fill="#42372b" stroke="#ffd281"/>
+<text x="350.04166666666663" y="282" fill="#ffd281" font-size="19" font-weight="650" text-anchor="middle">Ċ</text>
+<rect x="383.5" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="409.9583333333333" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">87</text>
+<text x="409.9583333333333" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="383.5" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="409.9583333333333" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">W</text>
+<rect x="443.41666666666663" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="469.87499999999994" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">111</text>
+<text x="469.87499999999994" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="443.41666666666663" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="469.87499999999994" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">o</text>
+<rect x="503.3333333333333" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="529.7916666666666" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">114</text>
+<text x="529.7916666666666" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="503.3333333333333" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="529.7916666666666" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">r</text>
+<rect x="563.25" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="589.7083333333334" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">108</text>
+<text x="589.7083333333334" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="563.25" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="589.7083333333334" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">l</text>
+<rect x="623.1666666666666" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="649.625" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">100</text>
+<text x="649.625" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="623.1666666666666" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="649.625" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">d</text>
+<text x="24" y="324" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">ByteLevel 映射结果</text>
+<text x="24" y="355" fill="#f0f4fa" font-size="24" font-weight="650" text-anchor="start">HelloĊWorld</text>
+<text x="736" y="355" fill="#bdc9d9" font-size="16" font-weight="400" text-anchor="end">11 个字节 → 11 个映射字符</text>
+<rect x="24" y="381" width="130" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="89" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">Hello World</text>
+<rect x="162" y="381" width="115" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="219.5" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">你好世界</text>
+<rect x="285" y="381" width="115" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="342.5" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">我爱学习</text>
+<rect x="408" y="381" width="60" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="438" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">😀</text>
+<rect x="476" y="381" width="150" height="30" rx="15" fill="#233e3b" stroke="#83d8bd"/>
+<text x="551" y="401" fill="#83d8bd" font-size="14" font-weight="650" text-anchor="middle">Hello\nWorld</text>
+<animate attributeName="opacity" values="0;0;1;0;0;0" keyTimes="0;0.2;0.4;0.6;0.8;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="3">
+<rect x="24" y="103" width="712" height="53" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="40" y="136" fill="#f0f4fa" font-size="22" font-weight="650" text-anchor="start">Hello World</text>
+<text x="24" y="186" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">UTF-8 字节（十进制）</text>
+<rect x="24" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="50.45833333333333" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">72</text>
+<text x="50.45833333333333" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="24" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="50.45833333333333" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">H</text>
+<rect x="83.91666666666666" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="110.37499999999999" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">101</text>
+<text x="110.37499999999999" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="83.91666666666666" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="110.37499999999999" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">e</text>
+<rect x="143.83333333333331" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="170.29166666666666" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">108</text>
+<text x="170.29166666666666" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="143.83333333333331" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="170.29166666666666" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">l</text>
+<rect x="203.75" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="230.20833333333334" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">108</text>
+<text x="230.20833333333334" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="203.75" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="230.20833333333334" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">l</text>
+<rect x="263.66666666666663" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="290.12499999999994" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">111</text>
+<text x="290.12499999999994" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="263.66666666666663" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="290.12499999999994" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">o</text>
+<rect x="323.5833333333333" y="197" width="52.916666666666664" height="32" rx="6" fill="#42372b" stroke="#ffd281"/>
+<text x="350.04166666666663" y="219" fill="#ffd281" font-size="16" font-weight="650" text-anchor="middle">32</text>
+<text x="350.04166666666663" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="323.5833333333333" y="257" width="52.916666666666664" height="39" rx="6" fill="#42372b" stroke="#ffd281"/>
+<text x="350.04166666666663" y="282" fill="#ffd281" font-size="19" font-weight="650" text-anchor="middle">Ġ</text>
+<rect x="383.5" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="409.9583333333333" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">87</text>
+<text x="409.9583333333333" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="383.5" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="409.9583333333333" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">W</text>
+<rect x="443.41666666666663" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="469.87499999999994" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">111</text>
+<text x="469.87499999999994" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="443.41666666666663" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="469.87499999999994" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">o</text>
+<rect x="503.3333333333333" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="529.7916666666666" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">114</text>
+<text x="529.7916666666666" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="503.3333333333333" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="529.7916666666666" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">r</text>
+<rect x="563.25" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="589.7083333333334" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">108</text>
+<text x="589.7083333333334" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="563.25" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="589.7083333333334" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">l</text>
+<rect x="623.1666666666666" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="649.625" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">100</text>
+<text x="649.625" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="623.1666666666666" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="649.625" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">d</text>
+<text x="24" y="324" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">ByteLevel 映射结果</text>
+<text x="24" y="355" fill="#f0f4fa" font-size="24" font-weight="650" text-anchor="start">HelloĠWorld</text>
+<text x="736" y="355" fill="#bdc9d9" font-size="16" font-weight="400" text-anchor="end">11 个字节 → 11 个映射字符</text>
+<rect x="24" y="381" width="130" height="30" rx="15" fill="#233e3b" stroke="#83d8bd"/>
+<text x="89" y="401" fill="#83d8bd" font-size="14" font-weight="650" text-anchor="middle">Hello World</text>
+<rect x="162" y="381" width="115" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="219.5" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">你好世界</text>
+<rect x="285" y="381" width="115" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="342.5" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">我爱学习</text>
+<rect x="408" y="381" width="60" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="438" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">😀</text>
+<rect x="476" y="381" width="150" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="551" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">Hello\nWorld</text>
+<animate attributeName="opacity" values="0;0;0;1;0;0" keyTimes="0;0.2;0.4;0.6;0.8;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="4">
+<rect x="24" y="103" width="712" height="53" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="40" y="136" fill="#f0f4fa" font-size="22" font-weight="650" text-anchor="start">你好世界</text>
+<text x="24" y="186" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">UTF-8 字节（十进制）</text>
+<rect x="24" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="50.45833333333333" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">228</text>
+<text x="50.45833333333333" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="24" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="50.45833333333333" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">ä</text>
+<rect x="83.91666666666666" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="110.37499999999999" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">189</text>
+<text x="110.37499999999999" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="83.91666666666666" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="110.37499999999999" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">½</text>
+<rect x="143.83333333333331" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="170.29166666666666" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">160</text>
+<text x="170.29166666666666" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="143.83333333333331" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="170.29166666666666" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">ł</text>
+<rect x="203.75" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="230.20833333333334" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">229</text>
+<text x="230.20833333333334" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="203.75" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="230.20833333333334" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">å</text>
+<rect x="263.66666666666663" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="290.12499999999994" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">165</text>
+<text x="290.12499999999994" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="263.66666666666663" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="290.12499999999994" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">¥</text>
+<rect x="323.5833333333333" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="350.04166666666663" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">189</text>
+<text x="350.04166666666663" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="323.5833333333333" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="350.04166666666663" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">½</text>
+<rect x="383.5" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="409.9583333333333" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">228</text>
+<text x="409.9583333333333" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="383.5" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="409.9583333333333" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">ä</text>
+<rect x="443.41666666666663" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="469.87499999999994" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">184</text>
+<text x="469.87499999999994" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="443.41666666666663" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="469.87499999999994" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">¸</text>
+<rect x="503.3333333333333" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="529.7916666666666" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">150</text>
+<text x="529.7916666666666" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="503.3333333333333" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="529.7916666666666" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">ĸ</text>
+<rect x="563.25" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="589.7083333333334" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">231</text>
+<text x="589.7083333333334" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="563.25" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="589.7083333333334" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">ç</text>
+<rect x="623.1666666666666" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="649.625" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">149</text>
+<text x="649.625" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="623.1666666666666" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="649.625" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">ķ</text>
+<rect x="683.0833333333333" y="197" width="52.916666666666664" height="32" rx="6" fill="#252c37" stroke="#3b4757"/>
+<text x="709.5416666666666" y="219" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="middle">140</text>
+<text x="709.5416666666666" y="248" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">↓</text>
+<rect x="683.0833333333333" y="257" width="52.916666666666664" height="39" rx="6" fill="#243751" stroke="#8abaff"/>
+<text x="709.5416666666666" y="282" fill="#8abaff" font-size="19" font-weight="650" text-anchor="middle">Į</text>
+<text x="24" y="324" fill="#bdc9d9" font-size="15" font-weight="650" text-anchor="start">ByteLevel 映射结果</text>
+<text x="24" y="355" fill="#f0f4fa" font-size="24" font-weight="650" text-anchor="start">ä½łå¥½ä¸ĸçķĮ</text>
+<text x="736" y="355" fill="#bdc9d9" font-size="16" font-weight="400" text-anchor="end">12 个字节 → 12 个映射字符</text>
+<rect x="24" y="381" width="130" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="89" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">Hello World</text>
+<rect x="162" y="381" width="115" height="30" rx="15" fill="#233e3b" stroke="#83d8bd"/>
+<text x="219.5" y="401" fill="#83d8bd" font-size="14" font-weight="650" text-anchor="middle">你好世界</text>
+<rect x="285" y="381" width="115" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="342.5" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">我爱学习</text>
+<rect x="408" y="381" width="60" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="438" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">😀</text>
+<rect x="476" y="381" width="150" height="30" rx="15" fill="#252c37" stroke="#3b4757"/>
+<text x="551" y="401" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">Hello\nWorld</text>
+<animate attributeName="opacity" values="0;0;0;0;1;0" keyTimes="0;0.2;0.4;0.6;0.8;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
+</g>
+</svg>

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="344" viewBox="0 0 760 344" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">PAD 如何把变长样本组成一个 Batch</title>
+<desc id="description">三个样本长度分别为 4、3、5，使用 ID 0 在右侧补齐到 5。填充位置的注意力掩码为零，EOS 处为一。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="343" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">PAD 如何把变长样本组成一个 Batch</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">蓝色：普通词元。绿色：EOS（ID 2）。黄色：PAD（ID 0）。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">1. 原始序列：长度分别为 4、3、5</text>
+<rect x="24" y="124" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="90.4" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">12</text>
+<rect x="168.8" y="124" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="235.20000000000002" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">35</text>
+<rect x="313.6" y="124" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">68</text>
+<rect x="458.40000000000003" y="124" width="132.8" height="44" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="524.8000000000001" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">2</text>
+<rect x="603.2" y="124" width="132.8" height="44" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="669.6" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">·</text>
+<rect x="24" y="180" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="90.4" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">53</text>
+<rect x="168.8" y="180" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="235.20000000000002" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">76</text>
+<rect x="313.6" y="180" width="132.8" height="44" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="380" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">2</text>
+<rect x="458.40000000000003" y="180" width="132.8" height="44" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="524.8000000000001" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">·</text>
+<rect x="603.2" y="180" width="132.8" height="44" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="669.6" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">·</text>
+<rect x="24" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="90.4" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">89</text>
+<rect x="168.8" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="235.20000000000002" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">22</text>
+<rect x="313.6" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">56</text>
+<rect x="458.40000000000003" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="524.8000000000001" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">71</text>
+<rect x="603.2" y="236" width="132.8" height="44" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="669.6" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">2</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">2. 右侧补齐：Input IDs 形状为 [3, 5]</text>
+<rect x="24" y="124" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="90.4" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">12</text>
+<rect x="168.8" y="124" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="235.20000000000002" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">35</text>
+<rect x="313.6" y="124" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">68</text>
+<rect x="458.40000000000003" y="124" width="132.8" height="44" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="524.8000000000001" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">2</text>
+<rect x="603.2" y="124" width="132.8" height="44" rx="8" fill="#42372b" stroke="#ffd281"/>
+<text x="669.6" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<rect x="24" y="180" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="90.4" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">53</text>
+<rect x="168.8" y="180" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="235.20000000000002" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">76</text>
+<rect x="313.6" y="180" width="132.8" height="44" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="380" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">2</text>
+<rect x="458.40000000000003" y="180" width="132.8" height="44" rx="8" fill="#42372b" stroke="#ffd281"/>
+<text x="524.8000000000001" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<rect x="603.2" y="180" width="132.8" height="44" rx="8" fill="#42372b" stroke="#ffd281"/>
+<text x="669.6" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<rect x="24" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="90.4" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">89</text>
+<rect x="168.8" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="235.20000000000002" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">22</text>
+<rect x="313.6" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">56</text>
+<rect x="458.40000000000003" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="524.8000000000001" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">71</text>
+<rect x="603.2" y="236" width="132.8" height="44" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="669.6" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">2</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">3. 构造 Attention Mask：1 表示真实位置，0 表示 PAD</text>
+<rect x="24" y="124" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="90.4" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="168.8" y="124" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="235.20000000000002" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="313.6" y="124" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="458.40000000000003" y="124" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="524.8000000000001" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="603.2" y="124" width="132.8" height="44" rx="8" fill="#42372b" stroke="#ffd281"/>
+<text x="669.6" y="151" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<rect x="24" y="180" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="90.4" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="168.8" y="180" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="235.20000000000002" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="313.6" y="180" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="458.40000000000003" y="180" width="132.8" height="44" rx="8" fill="#42372b" stroke="#ffd281"/>
+<text x="524.8000000000001" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<rect x="603.2" y="180" width="132.8" height="44" rx="8" fill="#42372b" stroke="#ffd281"/>
+<text x="669.6" y="207" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<rect x="24" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="90.4" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="168.8" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="235.20000000000002" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="313.6" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="458.40000000000003" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="524.8000000000001" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="603.2" y="236" width="132.8" height="44" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="669.6" y="263" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<text x="24" y="326" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">忽略 PAD 的训练损失时，再把对应的 labels 设为 −100。</text>
+</svg>

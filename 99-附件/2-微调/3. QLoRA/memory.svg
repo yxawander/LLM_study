@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="314" viewBox="0 0 760 314" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">7B 模型的理论权重存储量</title>
+<desc id="description">按十进制 GB 计算，只统计基础权重，不计量化元数据、适配器、激活和优化器状态。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="313" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">7B 模型的理论权重存储量</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">按十进制 GB 计算，只统计基础权重，不计量化元数据、适配器、激活和优化器状态。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">FP32　7 × 4 = 28 GB</text>
+<text x="24" y="144" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="start">FP32</text>
+<rect x="177" y="127" width="460" height="22" rx="5" fill="#252c37" stroke="#3b4757"/>
+<rect x="177" y="127" width="460" height="22" rx="5" fill="#304e74" stroke="#8abaff"/>
+<text x="736" y="144" fill="#8abaff" font-size="16" font-weight="650" text-anchor="end">28 GB</text>
+<text x="24" y="188" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="start">LoRA · FP16</text>
+<rect x="177" y="171" width="460" height="22" rx="5" fill="#252c37" stroke="#3b4757"/>
+<rect x="177" y="171" width="230" height="22" rx="5" fill="#483f68" stroke="#ccb7ff"/>
+<text x="736" y="188" fill="#ccb7ff" font-size="16" font-weight="650" text-anchor="end">14 GB</text>
+<text x="24" y="232" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="start">QLoRA · 4-bit</text>
+<rect x="177" y="215" width="460" height="22" rx="5" fill="#252c37" stroke="#3b4757"/>
+<rect x="177" y="215" width="58" height="22" rx="5" fill="#483f68" stroke="#ccb7ff"/>
+<text x="736" y="232" fill="#ccb7ff" font-size="16" font-weight="650" text-anchor="end">3.5 GB</text>
+<text x="24" y="282" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">每个权重用 32 位表示，70 亿个权重共占 28 GB。</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">LoRA · FP16　7 × 2 = 14 GB</text>
+<text x="24" y="144" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="start">FP32</text>
+<rect x="177" y="127" width="460" height="22" rx="5" fill="#252c37" stroke="#3b4757"/>
+<rect x="177" y="127" width="460" height="22" rx="5" fill="#483f68" stroke="#ccb7ff"/>
+<text x="736" y="144" fill="#ccb7ff" font-size="16" font-weight="650" text-anchor="end">28 GB</text>
+<text x="24" y="188" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="start">LoRA · FP16</text>
+<rect x="177" y="171" width="460" height="22" rx="5" fill="#252c37" stroke="#3b4757"/>
+<rect x="177" y="171" width="230" height="22" rx="5" fill="#304e74" stroke="#8abaff"/>
+<text x="736" y="188" fill="#8abaff" font-size="16" font-weight="650" text-anchor="end">14 GB</text>
+<text x="24" y="232" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="start">QLoRA · 4-bit</text>
+<rect x="177" y="215" width="460" height="22" rx="5" fill="#252c37" stroke="#3b4757"/>
+<rect x="177" y="215" width="58" height="22" rx="5" fill="#483f68" stroke="#ccb7ff"/>
+<text x="736" y="232" fill="#ccb7ff" font-size="16" font-weight="650" text-anchor="end">3.5 GB</text>
+<text x="24" y="282" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">冻结 FP16 权重仍需 14 GB，是 FP32 存储量的一半。</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">QLoRA · 4-bit　7 × 0.5 = 3.5 GB</text>
+<text x="24" y="144" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="start">FP32</text>
+<rect x="177" y="127" width="460" height="22" rx="5" fill="#252c37" stroke="#3b4757"/>
+<rect x="177" y="127" width="460" height="22" rx="5" fill="#483f68" stroke="#ccb7ff"/>
+<text x="736" y="144" fill="#ccb7ff" font-size="16" font-weight="650" text-anchor="end">28 GB</text>
+<text x="24" y="188" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="start">LoRA · FP16</text>
+<rect x="177" y="171" width="460" height="22" rx="5" fill="#252c37" stroke="#3b4757"/>
+<rect x="177" y="171" width="230" height="22" rx="5" fill="#483f68" stroke="#ccb7ff"/>
+<text x="736" y="188" fill="#ccb7ff" font-size="16" font-weight="650" text-anchor="end">14 GB</text>
+<text x="24" y="232" fill="#f0f4fa" font-size="16" font-weight="650" text-anchor="start">QLoRA · 4-bit</text>
+<rect x="177" y="215" width="460" height="22" rx="5" fill="#252c37" stroke="#3b4757"/>
+<rect x="177" y="215" width="58" height="22" rx="5" fill="#304e74" stroke="#8abaff"/>
+<text x="736" y="232" fill="#8abaff" font-size="16" font-weight="650" text-anchor="end">3.5 GB</text>
+<text x="24" y="282" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">基础权重量化到 4 位后，理论存储量比 FP16 减少 75%。</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+</svg>

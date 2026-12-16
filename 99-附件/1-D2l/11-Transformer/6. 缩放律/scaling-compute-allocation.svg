@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="367" viewBox="0 0 760 367" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">同等算力增长下的模型参数预测</title>
+<desc id="description">两条线分别以各自的起点归一化。算力增至 1000 倍时，Kaplan 预测 154.88 倍参数，Chinchilla 近似预测 31.62 倍。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="366" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">同等算力增长下的模型参数预测</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">两轴均为对数刻度，参数量按各研究自己的起点归一化。</text>
+<line x1="101" y1="287" x2="671" y2="287" stroke="#3b4757" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="84" y="292" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="end">1×</text>
+<line x1="101" y1="210" x2="671" y2="210" stroke="#3b4757" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="84" y="215" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="end">10×</text>
+<line x1="101" y1="133" x2="671" y2="133" stroke="#3b4757" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="84" y="138" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="end">100×</text>
+<line x1="101" y1="107" x2="101" y2="290" stroke="#3b4757" stroke-width="1.5"/>
+<line x1="101" y1="287" x2="671" y2="287" stroke="#3b4757" stroke-width="1.5"/>
+<text x="101" y="309" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">1×</text>
+<text x="291" y="309" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">10×</text>
+<text x="481" y="309" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">100×</text>
+<text x="671" y="309" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="middle">1,000×</text>
+<path d="M 101 287 L 291 230.79 L 481 174.58 L 671 118.37" fill="none" stroke="#8abaff" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="101" cy="287" r="4" fill="#8abaff"/>
+<circle cx="291" cy="230.79" r="4" fill="#8abaff"/>
+<circle cx="481" cy="174.58" r="4" fill="#8abaff"/>
+<circle cx="671" cy="118.37" r="4" fill="#8abaff"/>
+<text x="671" y="108.37" fill="#8abaff" font-size="15" font-weight="650" text-anchor="middle">154.88×</text>
+<path d="M 101 287 L 291 248.52 L 481 210 L 671 171.5" fill="none" stroke="#83d8bd" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="101" cy="287" r="4" fill="#83d8bd"/>
+<circle cx="291" cy="248.52" r="4" fill="#83d8bd"/>
+<circle cx="481" cy="210" r="4" fill="#83d8bd"/>
+<circle cx="671" cy="171.5" r="4" fill="#83d8bd"/>
+<text x="671" y="161.5" fill="#83d8bd" font-size="15" font-weight="650" text-anchor="middle">31.62×</text>
+<text x="105" y="344" fill="#8abaff" font-size="15" font-weight="400" text-anchor="start">● Kaplan</text>
+<text x="240" y="344" fill="#83d8bd" font-size="15" font-weight="400" text-anchor="start">● Chinchilla</text>
+<text x="666" y="344" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="end">训练算力倍数</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="282" viewBox="0 0 760 282" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">从整段回答到一个奖励分数</title>
+<desc id="description">批量大小为 B，序列长度为 T，隐藏维度为 d。每条回答取最后一个有效位置的向量。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="281" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">从整段回答到一个奖励分数</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">批量大小为 B，序列长度为 T，隐藏维度为 d。每条回答取最后一个有效位置的向量。</text>
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">奖励头做一次线性投影　r = wᵀh + b</text>
+<rect x="24" y="130" width="157" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="102.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">输入序列</text>
+<text x="102.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[B, T]</text>
+<path d="M185 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="209" y="130" width="157" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="287.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Transformer</text>
+<text x="287.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[B, T, d]</text>
+<path d="M370 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="394" y="130" width="157" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="472.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">取有效末位</text>
+<text x="472.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[B, d]</text>
+<path d="M555 168h20" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="579" y="130" width="157" height="76" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="657.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">线性奖励头</text>
+<text x="657.5" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[B, 1] → [B]</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">每条回答得到一个标量分数。右侧有填充时，应先定位真正的末尾。</text>
+</svg>

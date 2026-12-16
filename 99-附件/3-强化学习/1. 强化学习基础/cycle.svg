@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="315" viewBox="0 0 760 315" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">智能体与环境的一次交互</title>
+<desc id="description">智能体根据当前状态选择动作，环境给出奖励并转移到下一个状态。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="314" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">智能体与环境的一次交互</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">智能体根据当前状态选择动作，环境给出奖励并转移到下一个状态。</text>
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">从时刻 t 到时刻 t + 1</text>
+<rect x="24" y="144" width="200" height="92" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="124" y="184" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">智能体 Agent</text>
+<text x="124" y="206" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">按策略 π 选择动作</text>
+<rect x="536" y="144" width="200" height="92" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="636" y="184" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">环境 Environment</text>
+<text x="636" y="206" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">更新状态并计算奖励</text>
+<path d="M225 164H534" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<text x="380" y="148" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">动作 aₜ</text>
+<path d="M535 215H226" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<text x="380" y="242" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">奖励 rₜ₊₁ 与新状态 sₜ₊₁</text>
+<text x="24" y="283" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">智能体用新状态继续决策，直至到达终止状态或本轮结束。</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">ByteLevel 编码「你好」</title>
+<desc id="description">原文本先变成六个 UTF-8 字节，再映射为可打印字符。MiniMind 主线将映射后的整段合并为一个词元，ID 为 1968。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="269" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">ByteLevel 编码「你好」</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">MiniMind 官方 tokenizer.json 实测。蓝色和紫色分别表示两个字的字节。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">UTF-8 编码：两个字 → 六个字节</text>
+<rect x="24" y="130" width="107.83333333333333" height="72" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="77.91666666666666" y="171" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">228</text>
+<rect x="144.83333333333331" y="130" width="107.83333333333333" height="72" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.74999999999997" y="171" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">189</text>
+<rect x="265.66666666666663" y="130" width="107.83333333333333" height="72" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="319.5833333333333" y="171" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">160</text>
+<rect x="386.5" y="130" width="107.83333333333333" height="72" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="440.4166666666667" y="171" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">229</text>
+<rect x="507.3333333333333" y="130" width="107.83333333333333" height="72" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="561.25" y="171" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">165</text>
+<rect x="628.1666666666666" y="130" width="107.83333333333333" height="72" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="682.0833333333333" y="171" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">189</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">ByteLevel 可逆映射：每个字节 → 一个可显示字符</text>
+<rect x="24" y="130" width="107.83333333333333" height="72" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="77.91666666666666" y="171" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">ä</text>
+<rect x="144.83333333333331" y="130" width="107.83333333333333" height="72" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.74999999999997" y="171" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">½</text>
+<rect x="265.66666666666663" y="130" width="107.83333333333333" height="72" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="319.5833333333333" y="171" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">ł</text>
+<rect x="386.5" y="130" width="107.83333333333333" height="72" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="440.4166666666667" y="171" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">å</text>
+<rect x="507.3333333333333" y="130" width="107.83333333333333" height="72" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="561.25" y="171" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">¥</text>
+<rect x="628.1666666666666" y="130" width="107.83333333333333" height="72" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="682.0833333333333" y="171" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">½</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">BPE 合并 → 查词表</text>
+<rect x="24" y="130" width="712" height="72" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="380" y="160" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">ä½łå¥½</text>
+<text x="380" y="182" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">ID：1968</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<text x="24" y="252" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">解码时按相反方向还原字节，得到「你好」。</text>
+</svg>

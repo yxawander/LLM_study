@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="282" viewBox="0 0 760 282" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">同一问题的成对偏好标注</title>
+<desc id="description">标注者比较同一提示下的两个候选回答，选出更符合要求的一条。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="281" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">同一问题的成对偏好标注</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">标注者比较同一提示下的两个候选回答，选出更符合要求的一条。</text>
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">用户提问　什么是机器学习？</text>
+<rect x="24" y="130" width="349.5" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 A　Chosen</text>
+<text x="198.75" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">从数据中学习规律，并用它进行预测。</text>
+<rect x="386.5" y="130" width="349.5" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="561.25" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">回答 B　Rejected</text>
+<text x="561.25" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">让计算机自己学习东西。</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">回答 A 更具体。偏好样本由同一个问题、优选回答 A 和落选回答 B 组成。</text>
+</svg>

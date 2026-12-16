@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="282" viewBox="0 0 760 282" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">为什么要取两个目标中的较小值？</title>
+<desc id="description">PPO 在原始项和裁剪项之间取较小值。这里 ε = 0.2，裁剪区间为 [0.8, 1.2]。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="281" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">为什么要取两个目标中的较小值？</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">PPO 在原始项和裁剪项之间取较小值。这里 ε = 0.2，裁剪区间为 [0.8, 1.2]。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">正优势　A = 2，r = 1.5</text>
+<rect x="24" y="130" width="349.5" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">原始项 rA</text>
+<text x="198.75" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">1.5 × 2 = 3</text>
+<rect x="386.5" y="130" width="349.5" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="561.25" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">裁剪项 clip(r)A</text>
+<text x="561.25" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">1.2 × 2 = 2.4</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">min(3, 2.4) = 2.4。比值超过上界后，继续增大 r 不再增加收益。</text>
+<animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">负优势　A = −2，r = 0.5</text>
+<rect x="24" y="130" width="349.5" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">原始项 rA</text>
+<text x="198.75" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0.5 × (−2) = −1</text>
+<rect x="386.5" y="130" width="349.5" height="76" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="561.25" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">裁剪项 clip(r)A</text>
+<text x="561.25" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0.8 × (−2) = −1.6</text>
+<text x="24" y="250" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">min(−1, −1.6) = −1.6。比值低于下界后，继续减小 r 不再增加收益。</text>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="268" viewBox="0 0 760 268" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">推测解码的四个候选如何验证</title>
+<desc id="description">草稿模型提出四个候选，目标模型并行验证。若第四个被拒绝，前三个保留，第四个位置从修正分布采样。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="267" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">推测解码的四个候选如何验证</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">示例接受前三个候选，在第四个位置应用修正采样。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">草稿模型提出 4 个候选</text>
+<rect x="24" y="132" width="168.25" height="67" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="108.125" y="170.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">草稿 1</text>
+<rect x="205.25" y="132" width="168.25" height="67" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="289.375" y="170.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">草稿 2</text>
+<rect x="386.5" y="132" width="168.25" height="67" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="470.625" y="170.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">草稿 3</text>
+<rect x="567.75" y="132" width="168.25" height="67" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="651.875" y="170.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">草稿 4</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">目标模型并行验证</text>
+<rect x="24" y="132" width="168.25" height="67" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="108.125" y="170.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">接受 1</text>
+<rect x="205.25" y="132" width="168.25" height="67" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="289.375" y="170.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">接受 2</text>
+<rect x="386.5" y="132" width="168.25" height="67" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="470.625" y="170.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">接受 3</text>
+<rect x="567.75" y="132" width="168.25" height="67" rx="8" fill="#42372b" stroke="#ffd281"/>
+<text x="651.875" y="170.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">拒绝 4</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">保留前三个，并按修正分布采样第 4 个</text>
+<rect x="24" y="132" width="168.25" height="67" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="108.125" y="170.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">保留 1</text>
+<rect x="205.25" y="132" width="168.25" height="67" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="289.375" y="170.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">保留 2</text>
+<rect x="386.5" y="132" width="168.25" height="67" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="470.625" y="170.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">保留 3</text>
+<rect x="567.75" y="132" width="168.25" height="67" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="651.875" y="170.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">修正后 4</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<text x="24" y="250" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">下一轮从修正后的前缀继续起草。</text>
+</svg>

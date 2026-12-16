@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="308" viewBox="0 0 760 308" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">RoPE 点积由相对位置决定</title>
+<desc id="description">两个原始向量同向且为单位向量。整体平移不改变相对偏移，单独移动 Key 会改变点积。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="307" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">RoPE 点积由相对位置决定</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">每前进一格旋转 20°。原始 Q、K 是同向单位向量。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">Q 位置 1 · K 位置 3 · j − i = 2 · 点积 ≈ 0.766</text>
+<rect x="24" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="65" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<text x="65" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="114" y="132" width="82" height="70" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="155" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<text x="155" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Q</text>
+<rect x="204" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="245" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">2</text>
+<text x="245" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="294" y="132" width="82" height="70" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="335" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">3</text>
+<text x="335" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K</text>
+<rect x="384" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="425" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">4</text>
+<text x="425" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="474" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="515" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">5</text>
+<text x="515" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="564" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="605" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">6</text>
+<text x="605" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="654" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="695" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">7</text>
+<text x="695" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<text x="24" y="247" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">夹角 = 20° × 2 = 40°</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">Q 位置 4 · K 位置 6 · j − i = 2 · 点积 ≈ 0.766</text>
+<rect x="24" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="65" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<text x="65" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="114" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="155" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<text x="155" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="204" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="245" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">2</text>
+<text x="245" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="294" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="335" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">3</text>
+<text x="335" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="384" y="132" width="82" height="70" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="425" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">4</text>
+<text x="425" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Q</text>
+<rect x="474" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="515" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">5</text>
+<text x="515" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="564" y="132" width="82" height="70" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="605" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">6</text>
+<text x="605" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K</text>
+<rect x="654" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="695" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">7</text>
+<text x="695" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<text x="24" y="247" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">夹角 = 20° × 2 = 40°</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">Q 位置 4 · K 位置 7 · j − i = 3 · 点积 ≈ 0.500</text>
+<rect x="24" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="65" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<text x="65" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="114" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="155" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<text x="155" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="204" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="245" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">2</text>
+<text x="245" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="294" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="335" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">3</text>
+<text x="335" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="384" y="132" width="82" height="70" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="425" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">4</text>
+<text x="425" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">Q</text>
+<rect x="474" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="515" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">5</text>
+<text x="515" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="564" y="132" width="82" height="70" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="605" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">6</text>
+<text x="605" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">·</text>
+<rect x="654" y="132" width="82" height="70" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="695" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">7</text>
+<text x="695" y="183" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">K</text>
+<text x="24" y="247" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">夹角 = 20° × 3 = 60°</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<text x="24" y="290" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">整体平移保持夹角，只移动 K 时夹角随相对偏移变化。</text>
+</svg>

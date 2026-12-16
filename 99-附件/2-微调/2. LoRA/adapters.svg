@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="369" viewBox="0 0 760 369" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">同一基础模型切换任务适配器</title>
+<desc id="description">三个适配器分别保存。切换任务时，基础权重 W₀ 保持不变。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="368" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">同一基础模型切换任务适配器</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">三个适配器分别保存。切换任务时，基础权重 W₀ 保持不变。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">法律任务，加载适配器 A</text>
+<rect x="24" y="171" width="194" height="80" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="121" y="205" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">共享基础模型</text>
+<text x="121" y="227" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">冻结 W₀</text>
+<rect x="271" y="125" width="218" height="48" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="380" y="155" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">适配器 A  ·  法律</text>
+<rect x="271" y="187" width="218" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="380" y="217" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">适配器 B  ·  医疗</text>
+<rect x="271" y="249" width="218" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="380" y="279" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">适配器 C  ·  编程</text>
+<path d="M219 211L269 149" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M490 149L541 211" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="543" y="171" width="193" height="80" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="639.5" y="205" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">法律任务</text>
+<text x="639.5" y="227" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">基础输出 + 分支增量</text>
+<text x="24" y="337" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">当前只使用适配器 A 的增量，其余两个分支不参与计算。</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">医疗任务，加载适配器 B</text>
+<rect x="24" y="171" width="194" height="80" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="121" y="205" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">共享基础模型</text>
+<text x="121" y="227" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">冻结 W₀</text>
+<rect x="271" y="125" width="218" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="380" y="155" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">适配器 A  ·  法律</text>
+<rect x="271" y="187" width="218" height="48" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="380" y="217" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">适配器 B  ·  医疗</text>
+<rect x="271" y="249" width="218" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="380" y="279" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">适配器 C  ·  编程</text>
+<path d="M219 211L269 211" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M490 211L541 211" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="543" y="171" width="193" height="80" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="639.5" y="205" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">医疗任务</text>
+<text x="639.5" y="227" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">基础输出 + 分支增量</text>
+<text x="24" y="337" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">当前只使用适配器 B 的增量，其余两个分支不参与计算。</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">编程任务，加载适配器 C</text>
+<rect x="24" y="171" width="194" height="80" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="121" y="205" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">共享基础模型</text>
+<text x="121" y="227" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">冻结 W₀</text>
+<rect x="271" y="125" width="218" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="380" y="155" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">适配器 A  ·  法律</text>
+<rect x="271" y="187" width="218" height="48" rx="8" fill="#252c37" stroke="#3b4757"/>
+<text x="380" y="217" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">适配器 B  ·  医疗</text>
+<rect x="271" y="249" width="218" height="48" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="380" y="279" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">适配器 C  ·  编程</text>
+<path d="M219 211L269 273" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M490 273L541 211" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="543" y="171" width="193" height="80" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="639.5" y="205" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">编程任务</text>
+<text x="639.5" y="227" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">基础输出 + 分支增量</text>
+<text x="24" y="337" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">当前只使用适配器 C 的增量，其余两个分支不参与计算。</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+</svg>

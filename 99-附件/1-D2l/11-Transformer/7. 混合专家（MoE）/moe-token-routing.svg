@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="313" viewBox="0 0 760 313" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">MoE 按词元选择 Top-k 专家</title>
+<desc id="description">第一个词元在 Top-1 下只选专家 1，在 Top-2 下增加专家 2。第二个词元的 Top-2 改选专家 3 和 2。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="312" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">MoE 按词元选择 Top-k 专家</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">条形表示路由概率，绿色表示本轮执行的专家。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">词元 A · Top-1</text>
+<text x="24" y="148" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">专家 1</text>
+<rect x="101" y="133" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="133" width="559" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="674" y="148" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">0.60</text>
+<text x="24" y="186" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">专家 2</text>
+<rect x="101" y="171" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="171" width="279.5" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="186" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">0.30</text>
+<text x="24" y="224" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">专家 3</text>
+<rect x="101" y="209" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="209" width="93.16666666666669" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="224" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">0.10</text>
+<text x="24" y="261" fill="#83d8bd" font-size="17" font-weight="400" text-anchor="start">选中专家（按概率列出）：专家 1</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">词元 A · Top-2</text>
+<text x="24" y="148" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">专家 1</text>
+<rect x="101" y="133" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="133" width="559" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="674" y="148" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">0.60</text>
+<text x="24" y="186" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">专家 2</text>
+<rect x="101" y="171" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="171" width="279.5" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="674" y="186" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">0.30</text>
+<text x="24" y="224" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">专家 3</text>
+<rect x="101" y="209" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="209" width="93.16666666666669" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="224" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">0.10</text>
+<text x="24" y="261" fill="#83d8bd" font-size="17" font-weight="400" text-anchor="start">选中专家（按概率列出）：专家 1、专家 2</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">词元 B · Top-2</text>
+<text x="24" y="148" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">专家 1</text>
+<rect x="101" y="133" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="133" width="186.33333333333337" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="148" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">0.20</text>
+<text x="24" y="186" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">专家 2</text>
+<rect x="101" y="171" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="171" width="279.5" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="674" y="186" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">0.30</text>
+<text x="24" y="224" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">专家 3</text>
+<rect x="101" y="209" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="209" width="465.83333333333337" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="674" y="224" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">0.50</text>
+<text x="24" y="261" fill="#83d8bd" font-size="17" font-weight="400" text-anchor="start">选中专家（按概率列出）：专家 3、专家 2</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<text x="24" y="295" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">本例用选中专家的原始路由概率加权。</text>
+</svg>

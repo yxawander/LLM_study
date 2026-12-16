@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="374" viewBox="0 0 760 374" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">ALiBi 斜率如何改变距离权重</title>
+<desc id="description">斜率为零时均分权重，斜率增大时当前位置权重上升。移动查询会改变可见范围。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="373" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">ALiBi 斜率如何改变距离权重</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">未加偏置的分数都为 2，为可见键加上 −mₕ × (i − j)。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">Query 位置 i = 5 · 斜率 mₕ = 0</text>
+<text x="24" y="135" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K0</text>
+<rect x="101" y="120" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="120" width="202.53623188405794" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="135" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">16.7%</text>
+<text x="24" y="168" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K1</text>
+<rect x="101" y="153" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="153" width="202.53623188405794" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="168" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">16.7%</text>
+<text x="24" y="201" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K2</text>
+<rect x="101" y="186" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="186" width="202.53623188405794" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="201" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">16.7%</text>
+<text x="24" y="234" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K3</text>
+<rect x="101" y="219" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="219" width="202.53623188405794" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="234" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">16.7%</text>
+<text x="24" y="267" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K4</text>
+<rect x="101" y="252" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="252" width="202.53623188405794" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="267" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">16.7%</text>
+<text x="24" y="300" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K5</text>
+<rect x="101" y="285" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="285" width="202.53623188405794" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="674" y="300" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">16.7%</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">Query 位置 i = 5 · 斜率 mₕ = 0.5</text>
+<text x="24" y="135" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K0</text>
+<rect x="101" y="120" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="120" width="41.30548558505963" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="135" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">3.4%</text>
+<text x="24" y="168" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K1</text>
+<rect x="101" y="153" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="153" width="68.10123268068533" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="168" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">5.6%</text>
+<text x="24" y="201" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K2</text>
+<rect x="101" y="186" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="186" width="112.27995088154461" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="201" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">9.2%</text>
+<text x="24" y="234" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K3</text>
+<rect x="101" y="219" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="219" width="185.1183432915682" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="234" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">15.2%</text>
+<text x="24" y="267" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K4</text>
+<rect x="101" y="252" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="252" width="305.20855018157687" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="267" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">25.1%</text>
+<text x="24" y="300" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K5</text>
+<rect x="101" y="285" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="285" width="503.20382868391323" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="674" y="300" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">41.4%</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">Query 位置 i = 3 · 斜率 mₕ = 0.5</text>
+<text x="24" y="135" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K0</text>
+<rect x="101" y="120" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="120" width="123.38870688516838" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="135" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">10.2%</text>
+<text x="24" y="168" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K1</text>
+<rect x="101" y="153" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="153" width="203.43358560576047" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="168" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">16.7%</text>
+<text x="24" y="201" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K2</text>
+<rect x="101" y="186" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="186" width="335.4052797630127" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="674" y="201" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">27.6%</text>
+<text x="24" y="234" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K3</text>
+<rect x="101" y="219" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="101" y="219" width="552.9898190504063" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="674" y="234" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">45.5%</text>
+<text x="24" y="267" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K4</text>
+<rect x="101" y="252" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<text x="674" y="267" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">屏蔽</text>
+<text x="24" y="300" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">K5</text>
+<rect x="101" y="285" width="559" height="18" rx="4" fill="#252c37" stroke="none"/>
+<text x="674" y="300" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">屏蔽</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<text x="24" y="356" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">因果掩码屏蔽 j &gt; i 的位置。</text>
+</svg>

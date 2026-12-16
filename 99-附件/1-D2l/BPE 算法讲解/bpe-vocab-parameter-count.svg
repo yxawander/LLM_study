@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="298" viewBox="0 0 760 298" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">词表大小如何影响参数量</title>
+<desc id="description">固定或改变隐藏维度时，共享 Embedding 和无偏置 LM Head 的参数量为 V 乘 H，独立权重为两倍。动画轮播三组词表与隐藏宽度。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="297" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">词表大小如何影响参数量</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">只计 Embedding 和无偏置 LM Head。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">词表 V = 6,400 · 隐藏宽度 H = 512</text>
+<rect x="24" y="133" width="349.5" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="165" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">共享权重</text>
+<text x="198.75" y="187" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">VH = 3,276,800</text>
+<rect x="386.5" y="133" width="349.5" height="76" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="561.25" y="165" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">独立权重</text>
+<text x="561.25" y="187" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">2VH = 6,553,600</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">词表 V = 32,000 · 隐藏宽度 H = 1,024</text>
+<rect x="24" y="133" width="349.5" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="165" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">共享权重</text>
+<text x="198.75" y="187" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">VH = 32,768,000</text>
+<rect x="386.5" y="133" width="349.5" height="76" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="561.25" y="165" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">独立权重</text>
+<text x="561.25" y="187" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">2VH = 65,536,000</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">词表 V = 128,000 · 隐藏宽度 H = 4,096</text>
+<rect x="24" y="133" width="349.5" height="76" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="165" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">共享权重</text>
+<text x="198.75" y="187" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">VH = 524,288,000</text>
+<rect x="386.5" y="133" width="349.5" height="76" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="561.25" y="165" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">独立权重</text>
+<text x="561.25" y="187" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">2VH = 1,048,576,000</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<text x="24" y="280" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">Embedding 和 LM Head 的权重存储形状均为 (V, H)。</text>
+</svg>

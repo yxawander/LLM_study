@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="306" viewBox="0 0 760 306" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">固定隐藏宽度时，词表怎样占用参数预算</title>
+<desc id="description">固定隐藏宽度 768。词表大小为 6400、32000、128000 时，共享词嵌入参数量约为 4.92M、24.58M、98.30M。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="305" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">固定隐藏宽度时，词表怎样占用参数预算</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">隐藏宽度 H = 768。只计共享的 Embedding 和无偏置 LM Head。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">词表 6,400 × 768 = 4,915,200 个权重</text>
+<text x="24" y="151" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">6,400</text>
+<rect x="125" y="136" width="506" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="125" y="136" width="25.3" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="645" y="151" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">4.92M</text>
+<text x="24" y="189" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">32,000</text>
+<rect x="125" y="174" width="506" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="125" y="174" width="126.5" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="645" y="189" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">24.58M</text>
+<text x="24" y="227" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">128,000</text>
+<rect x="125" y="212" width="506" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="125" y="212" width="506" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="645" y="227" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">98.30M</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">词表 32,000 × 768 = 24,576,000 个权重</text>
+<text x="24" y="151" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">6,400</text>
+<rect x="125" y="136" width="506" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="125" y="136" width="25.3" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="645" y="151" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">4.92M</text>
+<text x="24" y="189" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">32,000</text>
+<rect x="125" y="174" width="506" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="125" y="174" width="126.5" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="645" y="189" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">24.58M</text>
+<text x="24" y="227" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">128,000</text>
+<rect x="125" y="212" width="506" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="125" y="212" width="506" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="645" y="227" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">98.30M</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">词表 128,000 × 768 = 98,304,000 个权重</text>
+<text x="24" y="151" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">6,400</text>
+<rect x="125" y="136" width="506" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="125" y="136" width="25.3" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="645" y="151" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">4.92M</text>
+<text x="24" y="189" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">32,000</text>
+<rect x="125" y="174" width="506" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="125" y="174" width="126.5" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="645" y="189" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">24.58M</text>
+<text x="24" y="227" fill="#f0f4fa" font-size="16" font-weight="400" text-anchor="start">128,000</text>
+<rect x="125" y="212" width="506" height="18" rx="4" fill="#252c37" stroke="none"/>
+<rect x="125" y="212" width="506" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="645" y="227" fill="#bdc9d9" font-size="16" font-weight="650" text-anchor="start">98.30M</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<text x="24" y="288" fill="#bdc9d9" font-size="14" font-weight="400" text-anchor="start">词表增大同时会扩大每个预测位置的 logits 维度。</text>
+</svg>
