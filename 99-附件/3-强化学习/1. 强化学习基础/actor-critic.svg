@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="358" viewBox="0 0 760 358" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">同一次过弯，两个网络各学什么？</title>
+<desc id="description">目标为 64，原预测为 50。Actor 提高右转概率，Critic 调高当前状态的估值。</desc>
+<rect x="0.5" y="0.5" width="759" height="357" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">同一次过弯，两个网络各学什么？</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">赛车选中右转，拿到 10 分。下一状态估值为 60，折扣因子为 0.9。</text>
+<text x="24" y="101" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">TD 目标 = 10 + 0.9 × 60 = 64</text>
+<rect x="213" y="118" width="334" height="40" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="380" y="144" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">TD 误差 = 64 − 50 = +14</text>
+<path d="M380 158v13 M199 171H561 M199 171v14m-4 -5 4 5 4 -5 M561 171v14m-4 -5 4 5 4 -5" fill="none" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="190" width="350" height="107" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="199" y="216" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Actor  ·  更新策略参数 θ</text>
+<text x="199" y="240" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">固定误差 +14，沿对数概率求导</text>
+<text x="199" y="262" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">损失 = −14 × ln(0.3) ≈ 16.86</text>
+<text x="199" y="284" fill="#8abaff" font-size="15" font-weight="400" text-anchor="middle">提高当前弯道的右转概率</text>
+<rect x="386" y="190" width="350" height="107" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="561" y="216" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Critic  ·  更新价值参数 φ</text>
+<text x="561" y="240" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">固定目标 64，沿当前估值求导</text>
+<text x="561" y="262" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">损失 = ½ × (50 − 64)² = 98</text>
+<text x="561" y="284" fill="#ccb7ff" font-size="15" font-weight="400" text-anchor="middle">让过弯前的估值从 50 向 64 靠近</text>
+<text x="24" y="333" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">同一个误差决定策略更新的方向，也告诉 Critic 这次估分偏低。</text>
+</svg>

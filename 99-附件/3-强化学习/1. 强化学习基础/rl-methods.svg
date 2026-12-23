@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="328" viewBox="0 0 760 328" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">强化学习中，哪些方法用策略梯度？</title>
+<desc id="description">DQN 拟合动作价值。REINFORCE 和常见的 Actor-Critic 方法用策略梯度改进策略。</desc>
+<rect x="0.5" y="0.5" width="759" height="327" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">强化学习中，哪些方法用策略梯度？</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">看训练时直接更新的对象，再看驱动更新的信号。</text>
+<text x="24" y="101" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">从同一段交互经历中学习</text>
+<path d="M380 110v13 M138 123H622 M138 123v14m-4 -5 4 5 4 -5 M380 123v14m-4 -5 4 5 4 -5 M622 123v14m-4 -5 4 5 4 -5" fill="none" stroke="#bdc9d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="142" width="228" height="120" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="138" y="170" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">基于价值</text>
+<text x="138" y="196" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">拟合动作价值 Q</text>
+<text x="138" y="218" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">根据 Q 选择动作</text>
+<text x="138" y="245" fill="#8abaff" font-size="15" font-weight="400" text-anchor="middle">Q-Learning、DQN</text>
+<rect x="266" y="142" width="228" height="120" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="380" y="170" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">直接优化策略</text>
+<text x="380" y="196" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">用采样回报加权</text>
+<text x="380" y="218" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">更新动作的对数概率</text>
+<text x="380" y="245" fill="#ccb7ff" font-size="15" font-weight="400" text-anchor="middle">REINFORCE</text>
+<rect x="508" y="142" width="228" height="120" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="622" y="170" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Actor-Critic</text>
+<text x="622" y="196" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">用价值估计构造优势</text>
+<text x="622" y="218" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">更新策略并训练价值网络</text>
+<text x="622" y="245" fill="#ccb7ff" font-size="15" font-weight="400" text-anchor="middle">A2C、常见的 PPO</text>
+<text x="24" y="303" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">右侧两种方法都用策略梯度，区别在于如何评价刚才的动作。</text>
+</svg>
