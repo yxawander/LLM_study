@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="435" viewBox="0 0 760 435" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">软损失和硬损失如何共同训练学生</title>
+<desc id="description">教师和学生读取相同的输入。教师提供目标分布，真实标签提供目标 Token。</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1 L9 5 L0 9Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="434" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">软损失和硬损失如何共同训练学生</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">教师和学生读取相同的输入。教师提供目标分布，真实标签提供目标 Token。</text>
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">两条损失路径　·　α 为硬损失的权重</text>
+<rect x="24" y="123" width="349.5" height="72" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="153.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Teacher  ·  冻结</text>
+<text x="198.75" y="176.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">输出教师分布 pᵀ</text>
+<rect x="386.5" y="123" width="349.5" height="72" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="561.25" y="153.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Student  ·  可训练</text>
+<text x="561.25" y="176.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">输出学生分布 qᵀ 和原始 logits</text>
+<path d="M198 196V236" stroke="#bdc9d9" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<path d="M561 196V236" stroke="#bdc9d9" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<path d="M450 196V216H310V236" stroke="#bdc9d9" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<rect x="24" y="239" width="349.5" height="69" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="268" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Soft Loss</text>
+<text x="198.75" y="291" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">T² × KL ( pᵀ ‖ qᵀ )</text>
+<rect x="386.5" y="239" width="349.5" height="69" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="561.25" y="268" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Hard Loss</text>
+<text x="561.25" y="291" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">交叉熵 CE (学生 logits, 真实标签)</text>
+<path d="M198 309V327H260V337" stroke="#bdc9d9" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<path d="M561 309V327H500V337" stroke="#bdc9d9" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<rect x="140" y="340" width="480" height="43" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="380" y="367.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">L = α × Hard Loss + (1 − α) × Soft Loss</text>
+<text x="24" y="408" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">反向传播时，优化器只更新学生模型的可训练参数。</text>
+</svg>

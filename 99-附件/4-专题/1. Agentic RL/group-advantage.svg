@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">同一任务下的四条轨迹</title>
+<desc id="description">比较偶数平方和编程任务的四次执行。奖励同时反映测试结果和额外成本。</desc>
+<rect x="0.5" y="0.5" width="759" height="299" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">同一任务下的四条轨迹</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">比较偶数平方和编程任务的四次执行。奖励同时反映测试结果和额外成本。</text>
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">组内均值 0.45　·　总体标准差 ≈ 0.45552</text>
+<rect x="24" y="126" width="169" height="106" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="108.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">轨迹 1 · 首次通过</text>
+<text x="108.5" y="185" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">奖励  1.0</text>
+<text x="108.5" y="208" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">优势  +1.21</text>
+<rect x="205" y="126" width="169" height="106" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="289.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">轨迹 2 · 修复后通过</text>
+<text x="289.5" y="185" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">奖励  0.8</text>
+<text x="289.5" y="208" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">优势  +0.77</text>
+<rect x="386" y="126" width="169" height="106" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="470.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">轨迹 3 · 工具错误</text>
+<text x="470.5" y="185" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">奖励  0</text>
+<text x="470.5" y="208" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">优势  −0.99</text>
+<rect x="567" y="126" width="169" height="106" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="651.5" y="162" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">轨迹 4 · 修改未果</text>
+<text x="651.5" y="185" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">奖励  0</text>
+<text x="651.5" y="208" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">优势  −0.99</text>
+<text x="24" y="273" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">轨迹 2 虽然经历一次失败，最终奖励仍高于组内均值，优势为正。</text>
+</svg>

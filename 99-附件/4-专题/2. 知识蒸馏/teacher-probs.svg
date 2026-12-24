@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="341" viewBox="0 0 760 341" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">四个候选 Token 的教师概率</title>
+<desc id="description">固定教师 logits 为 [5, 2, 1, 0]，按同一个词表顺序比较两种温度。</desc>
+<rect x="0.5" y="0.5" width="759" height="340" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">四个候选 Token 的教师概率</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">固定教师 logits 为 [5, 2, 1, 0]，按同一个词表顺序比较两种温度。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">1 / 2　T = 1　·　z / T = [5, 2, 1, 0]</text>
+<text x="28" y="147" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">北京</text>
+<rect x="121" y="132" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="132" width="469.85200000000003" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="730" y="147" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="end">93.04%</text>
+<text x="28" y="187" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">上海</text>
+<rect x="121" y="172" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="172" width="23.381500000000003" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="730" y="187" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="end">4.63%</text>
+<text x="28" y="227" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">南京</text>
+<rect x="121" y="212" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="212" width="8.585" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="730" y="227" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="end">1.70%</text>
+<text x="28" y="267" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">广州</text>
+<rect x="121" y="252" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="252" width="3.1814999999999998" height="18" rx="4" fill="#83d8bd" stroke="none"/>
+<text x="730" y="267" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="end">0.63%</text>
+<text x="24" y="314" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">北京的概率约为 93.04%，四项之和为 100%。</text>
+<animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">2 / 2　T = 2　·　z / T = [2.5, 1, 0.5, 0]</text>
+<text x="28" y="147" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">北京</text>
+<rect x="121" y="132" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="132" width="350.57099999999997" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="147" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">69.42%</text>
+<text x="28" y="187" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">上海</text>
+<rect x="121" y="172" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="172" width="78.22449999999999" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="187" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">15.49%</text>
+<text x="28" y="227" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">南京</text>
+<rect x="121" y="212" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="212" width="47.419500000000006" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="227" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">9.39%</text>
+<text x="28" y="267" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">广州</text>
+<rect x="121" y="252" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="252" width="28.785" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="267" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">5.70%</text>
+<text x="24" y="314" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">北京仍排第一，其余三个候选合计约占 30.58%。</text>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+</g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="388" viewBox="0 0 760 388" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">隐藏维度不同，输出词表如何对齐</title>
+<desc id="description">两个模型读取相同前缀，各自通过输出层投影到共享词表。</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1 L9 5 L0 9Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="387" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">隐藏维度不同，输出词表如何对齐</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">两个模型读取相同前缀，各自通过输出层投影到共享词表。</text>
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">相同 Tokenizer　·　相同目标位置　·　相同 Token ID 含义</text>
+<rect x="24" y="125" width="349.5" height="97" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="156.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Teacher  ·  7B</text>
+<text x="198.75" y="179.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">32 层 Transformer</text>
+<text x="198.75" y="202.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">隐藏状态 [B, L, 4096]</text>
+<rect x="386.5" y="125" width="349.5" height="97" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="561.25" y="156.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Student  ·  0.5B</text>
+<text x="561.25" y="179.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">16 层 Transformer</text>
+<text x="561.25" y="202.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">隐藏状态 [B, L, 1024]</text>
+<path d="M198 223V254" stroke="#bdc9d9" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<path d="M561 223V254" stroke="#bdc9d9" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<rect x="24" y="257" width="349.5" height="70" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="198.75" y="286.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Teacher logits</text>
+<text x="198.75" y="309.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[B, L, 50000]</text>
+<rect x="386.5" y="257" width="349.5" height="70" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="561.25" y="286.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">Student logits</text>
+<text x="561.25" y="309.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">[B, L, 50000]</text>
+<text x="24" y="361" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">沿词表维归一化后，可以逐位置比较两边的概率分布。</text>
+</svg>

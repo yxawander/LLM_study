@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="328" viewBox="0 0 760 328" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">从变长输入到有效位置掩码</title>
+<desc id="description">两条样本长度为 5 和 3。用 ID 0 在右侧补齐，蓝色表示有效输入，紫色表示补齐位置。</desc>
+<rect x="0.5" y="0.5" width="759" height="327" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">从变长输入到有效位置掩码</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">两条样本长度为 5 和 3。用 ID 0 在右侧补齐，蓝色表示有效输入，紫色表示补齐位置。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">1 / 3　原始 Token ID</text>
+<text x="28" y="160" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">样本 A</text>
+<rect x="126" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="183" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">101</text>
+<rect x="250" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="307" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">102</text>
+<rect x="374" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="431" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">103</text>
+<rect x="498" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="555" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">104</text>
+<rect x="622" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="679" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">105</text>
+<text x="28" y="228" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">样本 B</text>
+<rect x="126" y="192" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="183" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">201</text>
+<rect x="250" y="192" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="307" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">202</text>
+<rect x="374" y="192" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="431" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">203</text>
+<rect x="498" y="192" width="114" height="56" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="555" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">—</text>
+<rect x="622" y="192" width="114" height="56" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="679" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">—</text>
+<text x="24" y="301" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">样本 B 比样本 A 短两个 Token。</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">2 / 3　补齐到相同长度</text>
+<text x="28" y="160" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">样本 A</text>
+<rect x="126" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="183" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">101</text>
+<rect x="250" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="307" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">102</text>
+<rect x="374" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="431" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">103</text>
+<rect x="498" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="555" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">104</text>
+<rect x="622" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="679" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">105</text>
+<text x="28" y="228" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">样本 B</text>
+<rect x="126" y="192" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="183" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">201</text>
+<rect x="250" y="192" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="307" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">202</text>
+<rect x="374" y="192" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="431" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">203</text>
+<rect x="498" y="192" width="114" height="56" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="555" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<rect x="622" y="192" width="114" height="56" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="679" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<text x="24" y="301" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">补齐后输入可以堆叠为 [2, 5]，两个 PAD 只用于占位。</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">3 / 3　生成输入有效位置掩码</text>
+<text x="28" y="160" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">样本 A</text>
+<rect x="126" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="183" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="250" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="307" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="374" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="431" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="498" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="555" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="622" y="124" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="679" y="158" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<text x="28" y="228" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">样本 B</text>
+<rect x="126" y="192" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="183" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="250" y="192" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="307" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="374" y="192" width="114" height="56" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="431" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">1</text>
+<rect x="498" y="192" width="114" height="56" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="555" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<rect x="622" y="192" width="114" height="56" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="679" y="226" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">0</text>
+<text x="24" y="301" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">输入有 8 个有效位置。计算预测损失时还要对齐下一词和监督范围。</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+</svg>

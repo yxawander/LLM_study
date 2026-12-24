@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="305" viewBox="0 0 760 305" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">温度如何改变 Softmax 分布</title>
+<desc id="description">固定 logits 为 [5, 2, 1]，仅改变温度 T，依次观察三类概率。</desc>
+<rect x="0.5" y="0.5" width="759" height="304" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">温度如何改变 Softmax 分布</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">固定 logits 为 [5, 2, 1]，仅改变温度 T，依次观察三类概率。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">1 / 3　T = 1　·　z / T = [5, 2, 1]</text>
+<text x="28" y="147" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">第一类</text>
+<rect x="121" y="132" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="132" width="472.68" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="147" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">93.6%</text>
+<text x="28" y="187" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">第二类</text>
+<rect x="121" y="172" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="172" width="23.735" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="187" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">4.7%</text>
+<text x="28" y="227" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">第三类</text>
+<rect x="121" y="212" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="212" width="8.585" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="227" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">1.7%</text>
+<text x="24" y="278" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">第一类占 93.6%，其余两类的概率较低。</text>
+<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">2 / 3　T = 2　·　z / T = [2.5, 1, 0.5]</text>
+<text x="28" y="147" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">第一类</text>
+<rect x="121" y="132" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="132" width="371.68" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="147" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">73.6%</text>
+<text x="28" y="187" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">第二类</text>
+<rect x="121" y="172" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="172" width="82.82" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="187" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">16.4%</text>
+<text x="28" y="227" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">第三类</text>
+<rect x="121" y="212" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="212" width="50.5" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="227" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">10.0%</text>
+<text x="24" y="278" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">温度升高后，第二类和第三类的概率差异更容易观察。</text>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">3 / 3　T = 5　·　z / T = [1, 0.4, 0.2]</text>
+<text x="28" y="147" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">第一类</text>
+<rect x="121" y="132" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="132" width="252.5" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="147" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">50.0%</text>
+<text x="28" y="187" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">第二类</text>
+<rect x="121" y="172" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="172" width="138.875" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="187" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">27.5%</text>
+<text x="28" y="227" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="start">第三类</text>
+<rect x="121" y="212" width="505" height="18" rx="4" fill="#323b49" stroke="none"/>
+<rect x="121" y="212" width="113.625" height="18" rx="4" fill="#8abaff" stroke="none"/>
+<text x="730" y="227" fill="#8abaff" font-size="17" font-weight="650" text-anchor="end">22.5%</text>
+<text x="24" y="278" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">温度继续升高，分布更平滑，三类的排序保持不变。</text>
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3333333333333333;0.6666666666666666;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</g>
+</svg>

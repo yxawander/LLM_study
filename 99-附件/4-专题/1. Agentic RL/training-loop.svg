@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="378" viewBox="0 0 760 378" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">从任务采样到模型更新</title>
+<desc id="description">采样阶段收集交互记录，训练阶段用奖励估计优势，更新策略参数。</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1 L9 5 L0 9Z" fill="#bdc9d9"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="377" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">从任务采样到模型更新</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">采样阶段收集交互记录，训练阶段用奖励估计优势，更新策略参数。</text>
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">一轮训练中的数据流</text>
+<rect x="24" y="124" width="212" height="78" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="130" y="157.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">策略模型 πθ</text>
+<text x="130" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">给定任务与工具</text>
+<rect x="274" y="124" width="212" height="78" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="157.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">采样轨迹</text>
+<text x="380" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">生成动作，调用工具</text>
+<rect x="524" y="124" width="212" height="78" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="630" y="157.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">环境交互</text>
+<text x="630" y="180.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">观察结果，继续决策</text>
+<rect x="524" y="236" width="212" height="78" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="630" y="269.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">轨迹评价</text>
+<text x="630" y="292.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">结果奖励与过程奖励</text>
+<rect x="274" y="236" width="212" height="78" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="269.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">估计优势</text>
+<text x="380" y="292.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">PPO / GAE 或组内比较</text>
+<rect x="24" y="236" width="212" height="78" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="130" y="269.5" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">更新策略</text>
+<text x="130" y="292.5" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">优化目标，更新参数 θ</text>
+<path d="M237 163H271" stroke="#bdc9d9" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<path d="M487 163H521" stroke="#bdc9d9" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<path d="M630 203V233" stroke="#bdc9d9" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<path d="M523 275H489" stroke="#bdc9d9" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<path d="M273 275H239" stroke="#bdc9d9" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<text x="24" y="351" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">按箭头从左上读到左下。更新后的策略用于下一轮采样。</text>
+</svg>

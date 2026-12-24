@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="276" viewBox="0 0 760 276" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">稀疏奖励与延迟反馈</title>
+<desc id="description">成功轨迹共七步。只有最终答案通过验证时，环境才给出 1 分。</desc>
+<rect x="0.5" y="0.5" width="759" height="275" rx="13" fill="#1f232a" stroke="#3b4757"/>
+<text x="24" y="36" fill="#f0f4fa" font-size="23" font-weight="650" text-anchor="start">稀疏奖励与延迟反馈</text>
+<text x="24" y="63" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="start">成功轨迹共七步。只有最终答案通过验证时，环境才给出 1 分。</text>
+<g opacity="1" data-frame="0">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">1 / 7　搜索　·　即时奖励 0</text>
+<rect x="24" y="126" width="88" height="81" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="68" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="68" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="128" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="172" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="172" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="232" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="276" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">分析</text>
+<text x="276" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="336" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="380" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="380" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="440" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="484" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="484" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="544" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="588" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">计算</text>
+<text x="588" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="648" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="692" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">输出</text>
+<text x="692" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<text x="24" y="249" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">没有即时奖励的步骤，仍可能影响最后的任务结果。</text>
+<animate attributeName="opacity" values="1;0;0;0;0;0;0;1" keyTimes="0;0.14285714285714285;0.2857142857142857;0.42857142857142855;0.5714285714285714;0.7142857142857143;0.8571428571428571;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="1">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">2 / 7　阅读　·　即时奖励 0</text>
+<rect x="24" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="68" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="68" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="128" y="126" width="88" height="81" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="172" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="172" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="232" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="276" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">分析</text>
+<text x="276" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="336" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="380" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="380" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="440" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="484" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="484" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="544" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="588" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">计算</text>
+<text x="588" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="648" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="692" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">输出</text>
+<text x="692" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<text x="24" y="249" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">没有即时奖励的步骤，仍可能影响最后的任务结果。</text>
+<animate attributeName="opacity" values="0;1;0;0;0;0;0;0" keyTimes="0;0.14285714285714285;0.2857142857142857;0.42857142857142855;0.5714285714285714;0.7142857142857143;0.8571428571428571;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="2">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">3 / 7　分析　·　即时奖励 0</text>
+<rect x="24" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="68" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="68" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="128" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="172" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="172" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="232" y="126" width="88" height="81" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="276" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">分析</text>
+<text x="276" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="336" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="380" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="380" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="440" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="484" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="484" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="544" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="588" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">计算</text>
+<text x="588" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="648" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="692" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">输出</text>
+<text x="692" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<text x="24" y="249" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">没有即时奖励的步骤，仍可能影响最后的任务结果。</text>
+<animate attributeName="opacity" values="0;0;1;0;0;0;0;0" keyTimes="0;0.14285714285714285;0.2857142857142857;0.42857142857142855;0.5714285714285714;0.7142857142857143;0.8571428571428571;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="3">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">4 / 7　搜索　·　即时奖励 0</text>
+<rect x="24" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="68" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="68" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="128" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="172" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="172" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="232" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="276" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">分析</text>
+<text x="276" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="336" y="126" width="88" height="81" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="380" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="380" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="440" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="484" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="484" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="544" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="588" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">计算</text>
+<text x="588" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="648" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="692" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">输出</text>
+<text x="692" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<text x="24" y="249" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">没有即时奖励的步骤，仍可能影响最后的任务结果。</text>
+<animate attributeName="opacity" values="0;0;0;1;0;0;0;0" keyTimes="0;0.14285714285714285;0.2857142857142857;0.42857142857142855;0.5714285714285714;0.7142857142857143;0.8571428571428571;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="4">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">5 / 7　阅读　·　即时奖励 0</text>
+<rect x="24" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="68" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="68" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="128" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="172" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="172" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="232" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="276" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">分析</text>
+<text x="276" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="336" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="380" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="440" y="126" width="88" height="81" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="484" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="484" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="544" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="588" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">计算</text>
+<text x="588" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<rect x="648" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="692" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">输出</text>
+<text x="692" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<text x="24" y="249" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">没有即时奖励的步骤，仍可能影响最后的任务结果。</text>
+<animate attributeName="opacity" values="0;0;0;0;1;0;0;0" keyTimes="0;0.14285714285714285;0.2857142857142857;0.42857142857142855;0.5714285714285714;0.7142857142857143;0.8571428571428571;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="5">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">6 / 7　计算　·　即时奖励 0</text>
+<rect x="24" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="68" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="68" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="128" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="172" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="172" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="232" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="276" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">分析</text>
+<text x="276" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="336" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="380" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="440" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="484" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="484" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="544" y="126" width="88" height="81" rx="8" fill="#35304a" stroke="#ccb7ff"/>
+<text x="588" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">计算</text>
+<text x="588" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="648" y="126" width="88" height="81" rx="8" fill="#282f39" stroke="#3b4757"/>
+<text x="692" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">输出</text>
+<text x="692" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">…</text>
+<text x="24" y="249" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">没有即时奖励的步骤，仍可能影响最后的任务结果。</text>
+<animate attributeName="opacity" values="0;0;0;0;0;1;0;0" keyTimes="0;0.14285714285714285;0.2857142857142857;0.42857142857142855;0.5714285714285714;0.7142857142857143;0.8571428571428571;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/>
+</g>
+<g opacity="0" data-frame="6">
+<text x="24" y="103" fill="#8abaff" font-size="19" font-weight="650" text-anchor="start">7 / 7　输出　·　即时奖励 1</text>
+<rect x="24" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="68" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="68" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="128" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="172" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="172" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="232" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="276" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">分析</text>
+<text x="276" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="336" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="380" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">搜索</text>
+<text x="380" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="440" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="484" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">阅读</text>
+<text x="484" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="544" y="126" width="88" height="81" rx="8" fill="#243751" stroke="#8abaff"/>
+<text x="588" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">计算</text>
+<text x="588" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="648" y="126" width="88" height="81" rx="8" fill="#233e3b" stroke="#83d8bd"/>
+<text x="692" y="161" fill="#f0f4fa" font-size="17" font-weight="650" text-anchor="middle">输出</text>
+<text x="692" y="184" fill="#bdc9d9" font-size="15" font-weight="400" text-anchor="middle">+1</text>
+<text x="24" y="249" fill="#83d8bd" font-size="17" font-weight="650" text-anchor="start">终点的 1 分可以传回早期动作，但无法单独说明哪一步最有贡献。</text>
+<animate attributeName="opacity" values="0;0;0;0;0;0;1;0" keyTimes="0;0.14285714285714285;0.2857142857142857;0.42857142857142855;0.5714285714285714;0.7142857142857143;0.8571428571428571;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/>
+</g>
+</svg>
